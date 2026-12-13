@@ -1,27 +1,6 @@
 {
   "wantedChannels": [
     {
-      "name": "Disney Jr. Hindi",
-      "type": "wanted",
-      "wantedSources": [],
-      "customMatchNames": [
-        "otv:: IN: Disney Junior"
-      ],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/7PQsGpKF/Hridoy-TV-pro-(17).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 338
-    },
-    {
       "name": "Pogo",
       "type": "wanted",
       "wantedSources": [],
@@ -825,29 +804,6 @@
       "isNew": false,
       "newUntil": null,
       "order": 334
-    },
-    {
-      "name": "Disney channel",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [
-        "otv:: IN | DISNEY HD"
-      ],
-      "customErrorEnabled": true,
-      "customErrorMessage": "এটি প্রো চ্যানেল,, মাত্র 50 টাকায় সকল চ্যানেল পান।",
-      "streams": [
-        "Https://pro"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "Https://pro",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/KzkJZV7Z/Hridoy-TV-new-channel-(16).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 336
     },
     {
       "name": "Disney Channel 2",
