@@ -1,5 +1,48 @@
 {
-  "wantedChannels": [],
+  "wantedChannels": [
+    {
+      "name": "Sony Max HD",
+      "type": "wanted",
+      "wantedSources": [],
+      "customMatchNames": [
+        "tbd::Sony max hd"
+      ],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "",
+      "category": "Movies",
+      "logo": "https://i.postimg.cc/cLmWkzdH/Hridoy-TV-channel-(4).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 33
+    },
+    {
+      "name": "Sony Pix",
+      "type": "wanted",
+      "wantedSources": [],
+      "customMatchNames": [
+        "tbd::Sony pix hd"
+      ],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "",
+      "category": "Movies",
+      "logo": "https://i.postimg.cc/523JKrft/Hridoy-TV-channel-(1).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 35
+    }
+  ],
   "customChannels": [
     {
       "name": "Star Jalsa",
@@ -591,6 +634,92 @@
       "isNew": false,
       "newUntil": null,
       "order": 31
+    },
+    {
+      "name": "Colors Cineplex",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://skym3u-play.hridoytvx.workers.dev/rishtey.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://skym3u-play.hridoytvx.workers.dev/rishtey.m3u8",
+      "category": "Movies",
+      "logo": "https://i.postimg.cc/cJZXGZJg/Hridoy-TV-pro-(58).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 32
+    },
+    {
+      "name": "Sony Max 2",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://pro.hridoytv-pro.workers.dev/live/483.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://pro.hridoytv-pro.workers.dev/live/483.m3u8",
+      "category": "Movies",
+      "logo": "https://i.postimg.cc/9QyJkzcC/Hridoy-TV-pro-(49).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 34
+    },
+    {
+      "name": "Zee Cinema",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": true,
+      "customErrorMessage": "এটি প্রো চ্যানেল। সকল প্রো চ্যানেল কিনুন মাত্র 50 টাকায়",
+      "streams": [
+        "Https://pro"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "Https://pro",
+      "category": "Movies",
+      "logo": "https://i.postimg.cc/2SwY9tCL/Hridoy-TV-channel-(6).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 36
+    },
+    {
+      "name": "ZEE Action",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [
+        "tbd::Zee action"
+      ],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://tbd.hossainhridoy.workers.dev/cdn/live/zee_action/playlist.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://tbd.hossainhridoy.workers.dev/cdn/live/zee_action/playlist.m3u8",
+      "category": "Movies",
+      "logo": "https://i.postimg.cc/g2Dpt7G6/Hridoy-TV-channel-(7).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 37
     }
   ]
 }
