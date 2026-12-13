@@ -21,7 +21,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 363
+      "order": 47
     }
   ],
   "customChannels": [
@@ -761,7 +761,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 331
+      "order": 38
     },
     {
       "name": "Cartoon Network",
@@ -782,7 +782,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 334
+      "order": 39
     },
     {
       "name": "Discovery Kids",
@@ -803,7 +803,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 339
+      "order": 40
     },
     {
       "name": "ZB Cartoon",
@@ -824,133 +824,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 341
-    },
-    {
-      "name": "Mr. Bean",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy2.hridoytvstream.workers.dev/mrbean.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy2.hridoytvstream.workers.dev/mrbean.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/vTMQ2CZg/hridoytvgate-(4).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 348
-    },
-    {
-      "name": "Barbie And Friends",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/barbieandfreinds.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/barbieandfreinds.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/SKrVy52p/Hridoy-TV-pro-(69).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 349
-    },
-    {
-      "name": "Kiddo plus",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/kiddoplus.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/kiddoplus.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/ydmqLqfX/Hridoy-TV-new-channels-(11).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": true,
-      "newUntil": null,
-      "order": 351
-    },
-    {
-      "name": "Pop",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/pop.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/pop.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/7LVXxcCR/Hridoy-TV-pro-(68).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 352
-    },
-    {
-      "name": "Smurf TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/smurftv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/smurftv.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/pdZk2791/Hridoy-TV-pro-(67).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 353
-    },
-    {
-      "name": "Minika Go",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy2.hridoytvstream.workers.dev/manikago.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy2.hridoytvstream.workers.dev/manikago.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/wMV9CF1G/hridoytvgate-(11).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 354
+      "order": 41
     },
     {
       "name": "Duck TV",
@@ -971,70 +845,28 @@
       "pinned": true,
       "isNew": true,
       "newUntil": null,
-      "order": 355
+      "order": 42
     },
     {
-      "name": "Power Kids Cartoon",
+      "name": "Pop",
       "type": "custom",
       "wantedSources": [],
       "customMatchNames": [],
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://proxy.hridoytv.workers.dev/powerkidstv.m3u8"
+        "https://proxy.hridoytv.workers.dev/pop.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/powerkidstv.m3u8",
+      "url": "https://proxy.hridoytv.workers.dev/pop.m3u8",
       "category": "Kids",
-      "logo": "https://i.postimg.cc/0QYgVgtZ/Hridoy-TV-new-channels-(14).webp",
+      "logo": "https://i.postimg.cc/7LVXxcCR/Hridoy-TV-pro-(68).webp",
       "enabled": true,
       "pinned": false,
-      "isNew": true,
-      "newUntil": null,
-      "order": 356
-    },
-    {
-      "name": "Iunior TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/iuniortv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/iuniortv.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/V6rDYT9Q/Hridoy-TV-new-channel-(13).webp",
-      "enabled": true,
-      "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 359
-    },
-    {
-      "name": "Niki Kids",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/nikikids.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/nikikids.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/QdYqrjvF/Resized-Image-2026-06-24-22-21-51-5636-1.webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 360
+      "order": 43
     },
     {
       "name": "Zoo Moo",
@@ -1057,7 +889,154 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 362
+      "order": 44
+    },
+    {
+      "name": "Power Kids Cartoon",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/powerkidstv.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/powerkidstv.m3u8",
+      "category": "Kids",
+      "logo": "https://i.postimg.cc/0QYgVgtZ/Hridoy-TV-new-channels-(14).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": true,
+      "newUntil": null,
+      "order": 45
+    },
+    {
+      "name": "Iunior TV",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/iuniortv.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/iuniortv.m3u8",
+      "category": "Kids",
+      "logo": "https://i.postimg.cc/V6rDYT9Q/Hridoy-TV-new-channel-(13).webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 46
+    },
+    {
+      "name": "Niki Kids",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/nikikids.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/nikikids.m3u8",
+      "category": "Kids",
+      "logo": "https://i.postimg.cc/QdYqrjvF/Resized-Image-2026-06-24-22-21-51-5636-1.webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 48
+    },
+    {
+      "name": "Kiddo plus",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/kiddoplus.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/kiddoplus.m3u8",
+      "category": "Kids",
+      "logo": "https://i.postimg.cc/ydmqLqfX/Hridoy-TV-new-channels-(11).webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": true,
+      "newUntil": null,
+      "order": 49
+    },
+    {
+      "name": "Minika Go",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy2.hridoytvstream.workers.dev/manikago.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy2.hridoytvstream.workers.dev/manikago.m3u8",
+      "category": "Kids",
+      "logo": "https://i.postimg.cc/wMV9CF1G/hridoytvgate-(11).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 50
+    },
+    {
+      "name": "Smurf TV",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/smurftv.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/smurftv.m3u8",
+      "category": "Kids",
+      "logo": "https://i.postimg.cc/pdZk2791/Hridoy-TV-pro-(67).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 51
+    },
+    {
+      "name": "Mr. Bean",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy2.hridoytvstream.workers.dev/mrbean.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy2.hridoytvstream.workers.dev/mrbean.m3u8",
+      "category": "Kids",
+      "logo": "https://i.postimg.cc/vTMQ2CZg/hridoytvgate-(4).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 52
     }
   ]
 }
