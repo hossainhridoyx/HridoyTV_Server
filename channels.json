@@ -305,11 +305,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://proxy.hridoytv.workers.dev/btv.m3u8"
+        "https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/btv.m3u8",
+      "url": "https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8",
       "category": "Bangla",
       "logo": "https://i.ibb.co.com/xtvzqfq6/4497388a4091.jpg",
       "enabled": true,
