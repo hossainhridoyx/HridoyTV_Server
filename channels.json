@@ -1109,11 +1109,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://proxy.hridoytv.workers.dev/starplus5555.m3u8"
+        "https://skym3u-play.hridoytvx.workers.dev/starplus.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/starplus5555.m3u8",
+      "url": "https://skym3u-play.hridoytvx.workers.dev/starplus.m3u8",
       "category": "Entertainment",
       "logo": "https://i.postimg.cc/bYFCDK6z/Hridoy-TV-pro-(21).webp",
       "enabled": true,
