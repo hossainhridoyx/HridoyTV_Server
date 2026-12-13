@@ -430,14 +430,14 @@
       "type": "custom",
       "wantedSources": [],
       "customMatchNames": [],
-      "customErrorEnabled": true,
-      "customErrorMessage": "It's pro TV channel. Contact us",
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
       "streams": [
-        "https://proxy.hri"
+        "https://proxy.hridoytv.workers.dev/deeptotv.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hri",
+      "url": "https://proxy.hridoytv.workers.dev/deeptotv.m3u8",
       "category": "Bangla",
       "logo": "https://i.ibb.co/BHV4kWFx/ffe2fcb27c15.jpg",
       "enabled": true,
