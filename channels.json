@@ -495,11 +495,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://proxy.hridoytv.workers.dev/asports.m3u8"
+        "https://cz-pli2.hridoytv-route.workers.dev/asports.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/asports.m3u8",
+      "url": "https://cz-pli2.hridoytv-route.workers.dev/asports.m3u8",
       "category": "Sports",
       "logo": "https://i.postimg.cc/T35zN6bL/A-sports-Hridoy-TV.jpg",
       "enabled": true,
