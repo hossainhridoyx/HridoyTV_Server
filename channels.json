@@ -1109,11 +1109,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://pro.hridoytv-pro.workers.dev/live/931.m3u8"
+        "https://proxy.hridoytv.workers.dev/starbharat.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://pro.hridoytv-pro.workers.dev/live/931.m3u8",
+      "url": "https://proxy.hridoytv.workers.dev/starbharat.m3u8",
       "category": "Entertainment",
       "logo": "https://i.postimg.cc/y6rQgwfY/Hridoy-TV-pro-(22).webp",
       "enabled": true,
@@ -1130,11 +1130,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://play.hridoytv-top.workers.dev/yay.m3u8"
+        "http://41.205.93.154/ZEE-TV/index.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://play.hridoytv-top.workers.dev/yay.m3u8",
+      "url": "http://41.205.93.154/ZEE-TV/index.m3u8",
       "category": "Entertainment",
       "logo": "https://i.postimg.cc/pdcdYZfc/Hridoy-TV-entertainment-channel-(6).webp",
       "enabled": true,
@@ -1172,11 +1172,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://play.hridoytv-top.workers.dev/yay.m3u8"
+        "https://proxy.hridoytv.workers.dev/hum.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://play.hridoytv-top.workers.dev/yay.m3u8",
+      "url": "https://proxy.hridoytv.workers.dev/hum.m3u8",
       "category": "Entertainment",
       "logo": "https://i.postimg.cc/vmZBVjVK/Hridoy-TV-entertainment-channel-(2).webp",
       "enabled": true,
