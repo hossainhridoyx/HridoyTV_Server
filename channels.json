@@ -1193,11 +1193,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://play.hridoytv-top.workers.dev/yay.m3u8"
+        "https://proxy.hridoytv.workers.dev/humsitary.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://play.hridoytv-top.workers.dev/yay.m3u8",
+      "url": "https://proxy.hridoytv.workers.dev/humsitary.m3u8",
       "category": "Entertainment",
       "logo": "https://i.postimg.cc/hGZGbrLM/Hridoy-TV-entertainment-channel-(3).webp",
       "enabled": true,
