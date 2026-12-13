@@ -1046,11 +1046,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://play.hridoytv-top.workers.dev/yay.m3u8"
+        "https://play.hridoytv-top.workers.dev/sonyentertainmnt_hd.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://play.hridoytv-top.workers.dev/yay.m3u8",
+      "url": "https://play.hridoytv-top.workers.dev/sonyentertainmnt_hd.m3u8",
       "category": "Entertainment",
       "logo": "https://i.postimg.cc/9fgftpdS/Hridoy-TV-entertainment-channel-(8).webp",
       "enabled": true,
@@ -1067,11 +1067,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://play.hridoytv-top.workers.dev/yay.m3u8"
+        "https://play.hridoytv-top.workers.dev/sonysab_hd.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://play.hridoytv-top.workers.dev/yay.m3u8",
+      "url": "https://play.hridoytv-top.workers.dev/sonysab_hd.m3u8",
       "category": "Entertainment",
       "logo": "https://i.postimg.cc/wB4BcVXG/Hridoy-TV-entertainment-channel-(7).webp",
       "enabled": true,
@@ -1088,11 +1088,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://play.hridoytv-top.workers.dev/yay.m3u8"
+        "https://skym3u-play.hridoytvx.workers.dev/colors.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://play.hridoytv-top.workers.dev/yay.m3u8",
+      "url": "https://skym3u-play.hridoytvx.workers.dev/colors.m3u8",
       "category": "Entertainment",
       "logo": "https://i.postimg.cc/sDQnpw8P/Hridoy-TV-pro-(33).webp",
       "enabled": true,
