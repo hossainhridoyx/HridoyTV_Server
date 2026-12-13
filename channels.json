@@ -243,11 +243,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://proxy.hridoytv.workers.dev/somoytv5.m3u8"
+        "https://proxy.hridoytv.workers.dev/somoytv6.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/somoytv5.m3u8",
+      "url": "https://proxy.hridoytv.workers.dev/somoytv6.m3u8",
       "category": "News",
       "logo": "https://i.postimg.cc/fTkfzcV4/Resized-Image-2026-07-20-20-31-04-6031-2.webp",
       "enabled": true,
