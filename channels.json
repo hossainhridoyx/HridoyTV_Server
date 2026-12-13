@@ -49,14 +49,14 @@
       "type": "custom",
       "wantedSources": [],
       "customMatchNames": [],
-      "customErrorEnabled": true,
-      "customErrorMessage": "এটি পেইড চ্যানেল। 50 টাকায় 7 দিন স্টার জলসা দেখুন। কিনতে Whatsapp করুন: 01953-561473",
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
       "streams": [
-        "https://buy.workers.dev/starj.m3u8"
+        "https://skym3u-play.hridoytvx.workers.dev/63839282/stream.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://buy.workers.dev/starj.m3u8",
+      "url": "https://skym3u-play.hridoytvx.workers.dev/63839282/stream.m3u8",
       "category": "Indian Bangla",
       "logo": "https://i.ibb.co/v4j2n2rb/daf4f35fe617.jpg",
       "enabled": true,
