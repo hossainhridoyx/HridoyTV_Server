@@ -292,10 +292,31 @@
       "category": "News",
       "logo": "https://i.postimg.cc/wvXKwKW4/Hridoy-TV-new-channels-(18).webp",
       "enabled": true,
-      "pinned": true,
+      "pinned": false,
       "isNew": true,
       "newUntil": null,
       "order": 14
+    },
+    {
+      "name": "BTV",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/btv.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/btv.m3u8",
+      "category": "Bangla",
+      "logo": "https://i.ibb.co.com/xtvzqfq6/4497388a4091.jpg",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 15
     },
     {
       "name": "SRK TV",
@@ -316,7 +337,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 15
+      "order": 16
     },
     {
       "name": "Asian TV",
@@ -337,7 +358,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 16
+      "order": 17
     },
     {
       "name": "Banglavission",
@@ -358,7 +379,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 17
+      "order": 18
     },
     {
       "name": "Nagorik TV",
@@ -379,7 +400,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 18
+      "order": 19
     },
     {
       "name": "GTV",
@@ -401,7 +422,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 19
+      "order": 20
     },
     {
       "name": "Deepto TV",
@@ -422,7 +443,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 20
+      "order": 21
     },
     {
       "name": "Maasranga TV",
@@ -443,7 +464,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 21
+      "order": 22
     },
     {
       "name": "T sports",
@@ -464,7 +485,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 22
+      "order": 23
     },
     {
       "name": "PTV sports",
@@ -485,7 +506,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 23
+      "order": 24
     },
     {
       "name": "A sports",
@@ -506,7 +527,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 24
+      "order": 25
     },
     {
       "name": "Ten cricket",
@@ -527,7 +548,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 27
+      "order": 28
     },
     {
       "name": "Sony Ten 2",
@@ -548,7 +569,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 29
+      "order": 30
     },
     {
       "name": "Sony Ten 5",
@@ -569,49 +590,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 30
-    },
-    {
-      "name": "BTV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://btv.hridoytv-channel.workers.dev/btv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://btv.hridoytv-channel.workers.dev/btv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.ibb.co.com/xtvzqfq6/4497388a4091.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 153
-    },
-    {
-      "name": "BTV News",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://btv.hridoytv-channel.workers.dev/news.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://btv.hridoytv-channel.workers.dev/news.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/Rhn6qk5f/Resized-Image-2026-07-24-12-00-40-9321-2.webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 154
+      "order": 31
     }
   ]
 }
