@@ -1,27 +1,5 @@
 {
-  "wantedChannels": [
-    {
-      "name": "Sony Ten 1",
-      "type": "wanted",
-      "wantedSources": [],
-      "customMatchNames": [
-        "tbd::Sony Ten Sports 1 HD"
-      ],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "",
-      "category": "Sports",
-      "logo": "https://i.postimg.cc/L5crRk13/Resized-Image-2026-06-25-09-53-34-9141-4.webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 28
-    }
-  ],
+  "wantedChannels": [],
   "customChannels": [
     {
       "name": "Star Jalsa",
@@ -475,11 +453,11 @@
       "customErrorEnabled": true,
       "customErrorMessage": "মাত্র 50 টাকা দিয়ে সকল প্রো চ্যানেল দেখুন। WhatsApp: 01953561473",
       "streams": [
-        "http://pro.hridoytv"
+        "https://proxy.hridoytv.workers.dev/tsports.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "http://pro.hridoytv",
+      "url": "https://proxy.hridoytv.workers.dev/tsports.m3u8",
       "category": "Sports",
       "logo": "https://i.postimg.cc/X7XkjfpT/Resized-Image-2026-07-20-20-31-03-8994-1.webp",
       "enabled": true,
@@ -493,14 +471,14 @@
       "type": "custom",
       "wantedSources": [],
       "customMatchNames": [],
-      "customErrorEnabled": true,
-      "customErrorMessage": "এটি প্রো চ্যানেল। দেখতে কন্টাক্ট করুন: Whatsapp: 01953561473",
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
       "streams": [
-        "https://pro"
+        "http://103.16.24.4:8083/4.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://pro",
+      "url": "http://103.16.24.4:8083/4.m3u8",
       "category": "Sports",
       "logo": "https://i.postimg.cc/SKNmzxCN/In-Shot-20260720-205147434.jpg",
       "enabled": true,
@@ -517,11 +495,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://proxy.hridoytv.workers.dev/asportshtv.m3u8"
+        "https://proxy.hridoytv.workers.dev/asports.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/asportshtv.m3u8",
+      "url": "https://proxy.hridoytv.workers.dev/asports.m3u8",
       "category": "Sports",
       "logo": "https://i.postimg.cc/T35zN6bL/A-sports-Hridoy-TV.jpg",
       "enabled": true,
@@ -529,48 +507,6 @@
       "isNew": false,
       "newUntil": null,
       "order": 24
-    },
-    {
-      "name": "Willow",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": true,
-      "customErrorMessage": "এটি প্রো চ্যানেল। কিনতে যোগাযোগ করুন।",
-      "streams": [
-        "Https://pro"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "Https://pro",
-      "category": "Sports",
-      "logo": "https://i.postimg.cc/KYC7nc0V/In-Shot-20260809-032306616.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 25
-    },
-    {
-      "name": "Star sports 2",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": true,
-      "customErrorMessage": "It's pro tv channel. Buy now: 01953561473 Whatsapp",
-      "streams": [
-        "https://pro"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://pro",
-      "category": "Sports",
-      "logo": "https://i.postimg.cc/SKqDbqKf/Hridoy-TV-pro-(61).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 26
     },
     {
       "name": "Ten cricket",
@@ -594,6 +530,48 @@
       "isNew": false,
       "newUntil": null,
       "order": 27
+    },
+    {
+      "name": "Sony Ten 2",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/sonyten2.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/sonyten2.m3u8",
+      "category": "Sports",
+      "logo": "https://i.postimg.cc/Gprqnrps/Hridoy-TV-pro-(59).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 29
+    },
+    {
+      "name": "Sony Ten 5",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/sonyten5.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/sonyten5.m3u8",
+      "category": "Sports",
+      "logo": "https://i.postimg.cc/zvs95wgw/Resized-Image-2026-06-25-09-53-34-0716-5.webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 30
     }
   ]
 }
