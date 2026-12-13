@@ -512,17 +512,15 @@
       "name": "Ten cricket",
       "type": "custom",
       "wantedSources": [],
-      "customMatchNames": [
-        "tbd::Sony ten cricket"
-      ],
-      "customErrorEnabled": true,
-      "customErrorMessage": "এই চ্যানেলটি প্রো চ্যানেল। মাত্র 50 টাকায় সকল প্রো চ্যানেল দেখুন।",
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
       "streams": [
-        "Https://fh"
+        "https://proxy.hridoytv.workers.dev/tencricket.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "Https://fh",
+      "url": "https://proxy.hridoytv.workers.dev/tencricket.m3u8",
       "category": "Sports",
       "logo": "https://i.postimg.cc/bv8mBxR3/In-Shot-20260820-121805068.jpg",
       "enabled": true,
