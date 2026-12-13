@@ -1,27 +1,6 @@
 {
   "wantedChannels": [
     {
-      "name": "Pogo",
-      "type": "wanted",
-      "wantedSources": [],
-      "customMatchNames": [
-        "tbd::Pogo"
-      ],
-      "customErrorEnabled": true,
-      "customErrorMessage": "এটি প্রো চ্যানেল। কিনতে কন্টাক্ট করুন।",
-      "streams": [],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/dtkrdDbQ/pogo-hridoytv.webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 340
-    },
-    {
       "name": "Kartoon Channel",
       "type": "wanted",
       "wantedSources": [],
@@ -806,39 +785,39 @@
       "order": 334
     },
     {
-      "name": "Disney Channel 2",
+      "name": "Cartoon Network HD+",
       "type": "custom",
       "wantedSources": [],
       "customMatchNames": [],
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "http://202.70.146.135:8000/play/a01q/index.m3u8"
+        "https://play.hridoytv-top.workers.dev/cartoon_network_hd.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "http://202.70.146.135:8000/play/a01q/index.m3u8",
+      "url": "https://play.hridoytv-top.workers.dev/cartoon_network_hd.m3u8",
       "category": "Kids",
-      "logo": "https://i.postimg.cc/5t5q8t6P/In-Shot-20260825-203230085.jpg",
+      "logo": "https://i.postimg.cc/brTzQ5wx/Hridoy-TV-HD-channel-(4).webp",
       "enabled": true,
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 337
+      "order": 335
     },
     {
       "name": "Discovery Kids",
       "type": "custom",
       "wantedSources": [],
       "customMatchNames": [],
-      "customErrorEnabled": true,
-      "customErrorMessage": "এটি প্রো চ্যানেল,, সকল চ্যানেল দেখতে কন্টাক্ট করুন।",
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
       "streams": [
-        "Https://pro"
+        "https://play.hridoytv-top.workers.dev/discovery_kids.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "Https://pro",
+      "url": "https://play.hridoytv-top.workers.dev/discovery_kids.m3u8",
       "category": "Kids",
       "logo": "https://i.postimg.cc/76RrTBzZ/Hridoy-TV-cartoon-(9).webp",
       "enabled": true,
@@ -846,6 +825,27 @@
       "isNew": false,
       "newUntil": null,
       "order": 339
+    },
+    {
+      "name": "Pogo",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": true,
+      "customErrorMessage": "এটি প্রো চ্যানেল। কিনতে কন্টাক্ট করুন।",
+      "streams": [
+        "https://play.hridoytv-top.workers.dev/pogo_sd.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://play.hridoytv-top.workers.dev/pogo_sd.m3u8",
+      "category": "Kids",
+      "logo": "https://i.postimg.cc/dtkrdDbQ/pogo-hridoytv.webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 340
     },
     {
       "name": "ZB Cartoon",
