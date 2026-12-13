@@ -1,27 +1,6 @@
 {
   "wantedChannels": [
     {
-      "name": "Banglavission",
-      "type": "wanted",
-      "wantedSources": [],
-      "customMatchNames": [
-        "att::Bangla Vision"
-      ],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "",
-      "category": "Bangla",
-      "logo": "https://i.ibb.co/GvnLQr2Q/6bf3cbbdd636.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 17
-    },
-    {
       "name": "Sony Ten 1",
       "type": "wanted",
       "wantedSources": [],
@@ -383,18 +362,39 @@
       "order": 16
     },
     {
+      "name": "Banglavission",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/banglavision.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/banglavision.m3u8",
+      "category": "Bangla",
+      "logo": "https://i.ibb.co/GvnLQr2Q/6bf3cbbdd636.jpg",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 17
+    },
+    {
       "name": "Nagorik TV",
       "type": "custom",
       "wantedSources": [],
       "customMatchNames": [],
-      "customErrorEnabled": true,
-      "customErrorMessage": "প্রো চ্যানেল। সকল প্রো চ্যানেল কিনুন মাত্র 50 টাকা থেকে।",
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
       "streams": [
-        "https://dip.itshridoy"
+        "https://wpu.hridoytv-direct.workers.dev/nagoriktv.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://dip.itshridoy",
+      "url": "https://wpu.hridoytv-direct.workers.dev/nagoriktv.m3u8",
       "category": "Bangla",
       "logo": "https://i.ibb.co/jPYGdxxX/0a6b9db45240.jpg",
       "enabled": true,
@@ -408,8 +408,8 @@
       "type": "custom",
       "wantedSources": [],
       "customMatchNames": [],
-      "customErrorEnabled": true,
-      "customErrorMessage": "⚠️ একটু অপেক্ষা করুন। প্লে না হলে আবার চেষ্টা করুন। (Please wait a moment. If it doesn’t play, please try again.)",
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
       "streams": [
         "https://wpu.hridoytv-direct.workers.dev/gtv2.m3u8",
         "https://wpu.hridoytv-direct.workers.dev/gtv2.m3u8"
