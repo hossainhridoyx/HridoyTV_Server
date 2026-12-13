@@ -831,8 +831,8 @@
       "type": "custom",
       "wantedSources": [],
       "customMatchNames": [],
-      "customErrorEnabled": true,
-      "customErrorMessage": "এটি প্রো চ্যানেল। কিনতে কন্টাক্ট করুন।",
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
       "streams": [
         "https://play.hridoytv-top.workers.dev/pogo_sd.m3u8"
       ],
