@@ -198,14 +198,14 @@
       "type": "custom",
       "wantedSources": [],
       "customMatchNames": [],
-      "customErrorEnabled": true,
-      "customErrorMessage": "এটি pro চ্যানেল। 50 টাকায় সকল চ্যানেল দেখুন।",
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
       "streams": [
-        "https://proxysonyaath5"
+        "https://proxy.hridoytv.workers.dev/sonyaath.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxysonyaath5",
+      "url": "https://proxy.hridoytv.workers.dev/sonyaath.m3u8",
       "category": "Indian Bangla",
       "logo": "https://i.ibb.co/twLtCSLS/1026986f1669.jpg",
       "enabled": true,
