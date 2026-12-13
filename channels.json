@@ -1,112 +1,6 @@
 {
   "wantedChannels": [
     {
-      "name": "Duranta TV 🔥",
-      "type": "wanted",
-      "wantedSources": [],
-      "customMatchNames": [
-        "jsbd:: duranta tv"
-      ],
-      "customErrorEnabled": true,
-      "customErrorMessage": "মাত্র 50 টাকায় দুরন্ত টিভিসহ সকল চ্যানেল দেখুন। WhatsApp: 01953561473",
-      "streams": [],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/nLgBTjrW/In-Shot-20260808-131440307.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 320
-    },
-    {
-      "name": "Sonic Bangla",
-      "type": "wanted",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [],
-      "backupStreams": [
-        "https://csockets.hellohridoy.workers.dev/sonicbangla.m3u8",
-        "https://pro.hridoytv-pro.workers.dev/live/1345.m3u8"
-      ],
-      "wantedSource": "",
-      "url": "",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/T1SCzDyb/Hridoy-TV-pro-(7).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 322
-    },
-    {
-      "name": "Hungama",
-      "type": "wanted",
-      "wantedSources": [],
-      "customMatchNames": [
-        "otv:: IN: Hungama**"
-      ],
-      "customErrorEnabled": true,
-      "customErrorMessage": "মাত্র 50 টাকা দিয়ে সকল প্রো চ্যানেল দেখুন। WhatsApp: 01953561473",
-      "streams": [],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/63M74wKX/In-Shot-20260722-230736763.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 328
-    },
-    {
-      "name": "Nickelodeon 🔥",
-      "type": "wanted",
-      "wantedSources": [],
-      "customMatchNames": [
-        "otv:: Af | DSTV: Nickelodeon HD"
-      ],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "",
-      "category": "Kids",
-      "logo": "https://iili.io/CpgdfYN.md.webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 330
-    },
-    {
-      "name": "Cartoon Network HD+",
-      "type": "wanted",
-      "wantedSources": [],
-      "customMatchNames": [
-        "tbd::Cartoon Network HD +"
-      ],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/brTzQ5wx/Hridoy-TV-HD-channel-(4).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 335
-    },
-    {
       "name": "Disney Jr. Hindi",
       "type": "wanted",
       "wantedSources": [],
@@ -891,207 +785,39 @@
       "order": 37
     },
     {
-      "name": "Duranta TV 2",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://csockets.hellohridoy.workers.dev/durontotv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://csockets.hellohridoy.workers.dev/durontotv.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/G3jqQKPN/In-Shot-20260808-124540267.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 321
-    },
-    {
-      "name": "Sonic Hindi",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://pro.hridoytv-pro.workers.dev/live/815.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://pro.hridoytv-pro.workers.dev/live/815.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/tJf2Kx1t/Hridoy-TV-pro-(10).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": true,
-      "newUntil": null,
-      "order": 323
-    },
-    {
-      "name": "Nick Bangla",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": true,
-      "customErrorMessage": "এটি প্রো চ্যানেল। মাত্র 50 টাকায় সকল চ্যানেল কিনুন।",
-      "streams": [
-        "https://pro.hridoytv-p"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://pro.hridoytv-p",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/C5tm3qZq/Hridoy-TV-pro-(6).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 324
-    },
-    {
-      "name": "Nick Hindi",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://pro.hridoytv-pro.workers.dev/live/545.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://pro.hridoytv-pro.workers.dev/live/545.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/yx5vMZJP/Hridoy-TV-pro-(12).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": true,
-      "newUntil": null,
-      "order": 325
-    },
-    {
-      "name": "Nick HD plus",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://pro.hridoytv-pro.workers.dev/live/1226.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://pro.hridoytv-pro.workers.dev/live/1226.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/8c3t26Fm/Hridoy-TV-pro-(11).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": true,
-      "newUntil": null,
-      "order": 326
-    },
-    {
-      "name": "Nick Jr.",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://pro.hridoytv-pro.workers.dev/live/544.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://pro.hridoytv-pro.workers.dev/live/544.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/nr50yDs0/Hridoy-TV-pro-(13).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": true,
-      "newUntil": null,
-      "order": 327
-    },
-    {
-      "name": "Super Hungama",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://hridoytv-xtserver.hridoytv-iptv.workers.dev/live/84eba2ffee00/a65e15d5c2/441060.m3u8?expire=357282e3673"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://hridoytv-xtserver.hridoytv-iptv.workers.dev/live/84eba2ffee00/a65e15d5c2/441060.m3u8?expire=357282e3673",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/4d9v6Z40/In-Shot-20260729-210416126.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": true,
-      "newUntil": null,
-      "order": 329
-    },
-    {
       "name": "Sony Yay",
       "type": "custom",
       "wantedSources": [],
       "customMatchNames": [],
-      "customErrorEnabled": true,
-      "customErrorMessage": "এটি প্রো চ্যানেল। কিনতে যোগাযোগ করুন: WhatsApp: 01953561473",
-      "streams": [
-        "https://proxy"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/KzWhg9TZ/Hridoy-TV-cartoon-(8).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 331
-    },
-    {
-      "name": "Sony yay Hindi",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://pro.hridoytv-pro.workers.dev/live/872.m3u8"
+        "https://play.hridoytv-top.workers.dev/yay.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://pro.hridoytv-pro.workers.dev/live/872.m3u8",
+      "url": "https://play.hridoytv-top.workers.dev/yay.m3u8",
       "category": "Kids",
-      "logo": "https://i.postimg.cc/brM37tG1/Hridoy-TV-pro-(9).webp",
+      "logo": "https://i.postimg.cc/KzWhg9TZ/Hridoy-TV-cartoon-(8).webp",
       "enabled": true,
       "pinned": false,
-      "isNew": true,
+      "isNew": false,
       "newUntil": null,
-      "order": 333
+      "order": 331
     },
     {
       "name": "Cartoon Network",
       "type": "custom",
       "wantedSources": [],
       "customMatchNames": [],
-      "customErrorEnabled": true,
-      "customErrorMessage": "এটি প্রো চ্যানেল। কিনতে কন্টাক্ট করুন প্লিজ।",
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
       "streams": [
-        "Https://pro"
+        "https://cz-pli2.hridoytv-route.workers.dev/cartoonnetpro.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "Https://pro",
+      "url": "https://cz-pli2.hridoytv-route.workers.dev/cartoonnetpro.m3u8",
       "category": "Kids",
       "logo": "https://i.postimg.cc/0Q41JtSP/Hridoy-TV-cartoon-(7).webp",
       "enabled": true,
