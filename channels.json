@@ -785,27 +785,6 @@
       "order": 334
     },
     {
-      "name": "Cartoon Network HD+",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://play.hridoytv-top.workers.dev/cartoon_network_hd.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://play.hridoytv-top.workers.dev/cartoon_network_hd.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/brTzQ5wx/Hridoy-TV-HD-channel-(4).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 335
-    },
-    {
       "name": "Discovery Kids",
       "type": "custom",
       "wantedSources": [],
@@ -827,27 +806,6 @@
       "order": 339
     },
     {
-      "name": "Pogo",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://play.hridoytv-top.workers.dev/pogo_sd.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://play.hridoytv-top.workers.dev/pogo_sd.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/dtkrdDbQ/pogo-hridoytv.webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 340
-    },
-    {
       "name": "ZB Cartoon",
       "type": "custom",
       "wantedSources": [],
@@ -867,132 +825,6 @@
       "isNew": false,
       "newUntil": null,
       "order": 341
-    },
-    {
-      "name": "Oggy and the cockroach",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/oggylover.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/oggylover.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/bJcc0YRT/Hridoy-TV-new-channels-(5).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": true,
-      "newUntil": null,
-      "order": 342
-    },
-    {
-      "name": "Batul The Great",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/batultg.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/batultg.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/MT220ZYm/Hridoy-TV-new-channels-(4).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": true,
-      "newUntil": null,
-      "order": 343
-    },
-    {
-      "name": "Doreamon",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/doreamon.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/doreamon.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/KzSS7c5n/Hridoy-TV-new-channels-(3).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": true,
-      "newUntil": null,
-      "order": 344
-    },
-    {
-      "name": "Gopal Bhar",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/gopalbhar.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/gopalbhar.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/9MkHqx9R/Hridoy-TV-cartoon-(12).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 345
-    },
-    {
-      "name": "Motu patlu",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy2.hridoytvstream.workers.dev/motupatlu.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy2.hridoytvstream.workers.dev/motupatlu.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/Rh9Mp2ZJ/hridoytvgate-(2).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 346
-    },
-    {
-      "name": "Tom and Jerry",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy2.hridoytvstream.workers.dev/tomandjerry.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy2.hridoytvstream.workers.dev/tomandjerry.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/HnHpvFk7/hridoytvgate-(1).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 347
     },
     {
       "name": "Mr. Bean",
@@ -1035,27 +867,6 @@
       "isNew": false,
       "newUntil": null,
       "order": 349
-    },
-    {
-      "name": "Green gold TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/greengoldtv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/greengoldtv.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/Ss60g0Zf/Hridoy-TV-new-channels-(12).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": true,
-      "newUntil": null,
-      "order": 350
     },
     {
       "name": "Kiddo plus",
@@ -1184,48 +995,6 @@
       "order": 356
     },
     {
-      "name": "Roya Kids",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/royakids.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/royakids.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/Z5DN2C3G/Hridoy-TV-(4).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 357
-    },
-    {
-      "name": "PBS Kids",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/pbskids.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/pbskids.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/RFhzhrWv/Hridoy-TV-cartoon-(1).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 358
-    },
-    {
       "name": "Iunior TV",
       "type": "custom",
       "wantedSources": [],
@@ -1268,27 +1037,6 @@
       "order": 360
     },
     {
-      "name": "Funny Junior",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/funnyjunior.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/funnyjunior.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/Cxr4Vw95/Resized-Image-2026-06-24-22-21-53-5067-2.webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 361
-    },
-    {
       "name": "Zoo Moo",
       "type": "custom",
       "wantedSources": [],
@@ -1310,111 +1058,6 @@
       "isNew": false,
       "newUntil": null,
       "order": 362
-    },
-    {
-      "name": "Nikky",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/nikki.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/nikki.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/3RqQDLG3/Hridoy-TV-cartoon-(6).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 364
-    },
-    {
-      "name": "Teen Nick",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/teennick.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/teennick.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/LXYNH7kR/Hridoy-TV-new-channel-(15).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 365
-    },
-    {
-      "name": "Nick Jr",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/nickjr.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/nickjr.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/wvy06P5Y/Hridoy-TV-new-channel-(14).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 366
-    },
-    {
-      "name": "Rongeen TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/rongeentv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/rongeentv.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/26tNBHWD/Hridoy-TV-cartoon-(5).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 367
-    },
-    {
-      "name": "Minimax",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/minimax.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/minimax.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/26yfyp1z/Hridoy-TV-cartoon-(3).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 368
     }
   ]
 }
