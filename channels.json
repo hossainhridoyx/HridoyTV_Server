@@ -320,18 +320,39 @@
       "order": 13
     },
     {
+      "name": "Zee 24 Ghonta",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/zee24ghonta.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/zee24ghonta.m3u8",
+      "category": "News",
+      "logo": "https://i.postimg.cc/wvXKwKW4/Hridoy-TV-new-channels-(18).webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": true,
+      "newUntil": null,
+      "order": 14
+    },
+    {
       "name": "SRK TV",
       "type": "custom",
       "wantedSources": [],
       "customMatchNames": [],
-      "customErrorEnabled": true,
-      "customErrorMessage": "It's pro TV channel. Contact for watch",
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
       "streams": [
-        "https://proxy.hrido"
+        "https://proxy.hridoytv.workers.dev/srktv.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hrido",
+      "url": "https://proxy.hridoytv.workers.dev/srktv.m3u8",
       "category": "Bangla",
       "logo": "https://i.ibb.co/QjrPw1s1/7a733e74ad4c.jpg",
       "enabled": true,
@@ -345,14 +366,14 @@
       "type": "custom",
       "wantedSources": [],
       "customMatchNames": [],
-      "customErrorEnabled": true,
-      "customErrorMessage": "এটি প্রো চ্যানেল। মাত্র 50 টাকায় সকল প্রো চ্যানেল দেখুন।",
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
       "streams": [
-        "https://proxy.hrido"
+        "https://proxy.hridoytv.workers.dev/asiantv2.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hrido",
+      "url": "https://proxy.hridoytv.workers.dev/asiantv2.m3u8",
       "category": "Bangla",
       "logo": "https://i.ibb.co/QFZRjVkC/cb928a1f3b49.jpg",
       "enabled": true,
