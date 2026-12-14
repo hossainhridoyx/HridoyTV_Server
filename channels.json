@@ -1039,6 +1039,48 @@
       "order": 52
     },
     {
+      "name": "FIFA no buffer",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/64.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/64.m3u8",
+      "category": "Sports",
+      "logo": "https://i.ibb.co/Tfwny4R/75a5babf73ea.jpg",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 56
+    },
+    {
+      "name": "Bioscope",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/bioscope3.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/bioscope3.m3u8",
+      "category": "Sports",
+      "logo": "https://i.ibb.co/Tx2Tpf73/747ed7fcf6d9.jpg",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 61
+    },
+    {
       "name": "Sony entertainment",
       "type": "custom",
       "wantedSources": [],
