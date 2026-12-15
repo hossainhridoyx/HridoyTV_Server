@@ -1057,7 +1057,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 370
+      "order": 53
     },
     {
       "name": "Colors HD",
@@ -1078,7 +1078,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 377
+      "order": 54
     },
     {
       "name": "Star Plus",
@@ -1099,7 +1099,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 386
+      "order": 55
     },
     {
       "name": "Star Bharat",
@@ -1120,7 +1120,7 @@
       "pinned": true,
       "isNew": true,
       "newUntil": null,
-      "order": 389
+      "order": 56
     },
     {
       "name": "Zee TV",
@@ -1141,7 +1141,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 393
+      "order": 57
     },
     {
       "name": "Tarang TV",
@@ -1162,7 +1162,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 402
+      "order": 58
     },
     {
       "name": "Hum TV",
@@ -1183,7 +1183,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 403
+      "order": 59
     },
     {
       "name": "Hum Sitary",
@@ -1204,7 +1204,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 404
+      "order": 60
     },
     {
       "name": "Hum Masala",
@@ -1225,7 +1225,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 405
+      "order": 61
     },
     {
       "name": "And TV",
@@ -1246,7 +1246,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 406
+      "order": 62
     },
     {
       "name": "Zing",
@@ -1267,7 +1267,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 407
+      "order": 63
     },
     {
       "name": "Dangal",
@@ -1288,7 +1288,28 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 409
+      "order": 64
+    },
+    {
+      "name": "Dangal 2",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/dangal2.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/dangal2.m3u8",
+      "category": "Entertainment",
+      "logo": "https://i.postimg.cc/SRkB5Z3q/Hridoy-TV-new-channels-(35).webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": true,
+      "newUntil": null,
+      "order": 65
     },
     {
       "name": "Animal Planet",
@@ -1309,7 +1330,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 415
+      "order": 66
     },
     {
       "name": "Animal Planet HD",
@@ -1330,7 +1351,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 416
+      "order": 67
     },
     {
       "name": "Discovery English",
@@ -1351,7 +1372,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 417
+      "order": 68
     },
     {
       "name": "National Geographic HD",
@@ -1372,7 +1393,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 421
+      "order": 69
     },
     {
       "name": "History TV",
@@ -1393,7 +1414,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 424
+      "order": 70
     },
     {
       "name": "Discover China",
@@ -1414,7 +1435,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 429
+      "order": 71
     },
     {
       "name": "Discover Pakistan",
@@ -1435,7 +1456,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 430
+      "order": 72
     },
     {
       "name": "Travel Xp",
@@ -1456,7 +1477,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 434
+      "order": 73
     },
     {
       "name": "Wild Earth",
@@ -1477,7 +1498,28 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 435
+      "order": 74
+    },
+    {
+      "name": "Safari",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/safari.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/safari.m3u8",
+      "category": "Lifestyle/Doc",
+      "logo": "https://i.postimg.cc/qRsf1fbp/Hridoy-TV-new-channels-(29).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": true,
+      "newUntil": null,
+      "order": 75
     }
   ]
 }
