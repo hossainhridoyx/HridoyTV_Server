@@ -511,48 +511,6 @@
       "order": 22
     },
     {
-      "name": "News 18 Bangla",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy2.hridoytvstream.workers.dev/news18bangla.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy2.hridoytvstream.workers.dev/news18bangla.m3u8",
-      "category": "News",
-      "logo": "https://i.postimg.cc/gcqcLcg8/hridoytvgate-(20).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 23
-    },
-    {
-      "name": "Raatdin Bangla",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://pro.hridoytv-pro.workers.dev/live/2027.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://pro.hridoytv-pro.workers.dev/live/2027.m3u8",
-      "category": "News",
-      "logo": "https://i.postimg.cc/8c3t26FZ/Hridoy-TV-pro-(15).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 25
-    },
-    {
       "name": "Abp Ananda",
       "type": "custom",
       "wantedSources": [],
