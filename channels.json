@@ -1123,27 +1123,6 @@
       "order": 58
     },
     {
-      "name": "Iunior TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/iuniortv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/iuniortv.m3u8",
-      "category": "Kids",
-      "logo": "https://i.postimg.cc/V6rDYT9Q/Hridoy-TV-new-channel-(13).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 59
-    },
-    {
       "name": "Niki Kids",
       "type": "custom",
       "wantedSources": [],
