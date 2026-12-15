@@ -1501,6 +1501,111 @@
       "order": 75
     },
     {
+      "name": "WildFlix",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/wildflix.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/wildflix.m3u8",
+      "category": "Lifestyle/Doc",
+      "logo": "https://i.postimg.cc/KYR8vHwz/Hridoy-TV-channel-(5).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 438
+    },
+    {
+      "name": "Terra Master Wild",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/terramasterwild.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/terramasterwild.m3u8",
+      "category": "Lifestyle/Doc",
+      "logo": "https://i.postimg.cc/TPp3Y4FR/Hridoy-TV-channel-(1).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 439
+    },
+    {
+      "name": "Nature Time",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/naturetime.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/naturetime.m3u8",
+      "category": "Lifestyle/Doc",
+      "logo": "https://i.postimg.cc/1zf35j2s/Hridoy-TV-channel-(4).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 440
+    },
+    {
+      "name": "4k Travel TV",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/4ktraveltv.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/4ktraveltv.m3u8",
+      "category": "Lifestyle/Doc",
+      "logo": "https://i.postimg.cc/wB7jTGZ7/Hridoy-TV-channel-(6).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 441
+    },
+    {
+      "name": "FailArmy",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/failarmy.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/failarmy.m3u8",
+      "category": "Lifestyle/Doc",
+      "logo": "https://i.postimg.cc/ZqsqFcPT/Hridoy-TV-entertainment-channel-(11).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 442
+    },
+    {
       "name": "CGTN document",
       "type": "custom",
       "wantedSources": [],
@@ -1520,48 +1625,6 @@
       "isNew": true,
       "newUntil": null,
       "order": 444
-    },
-    {
-      "name": "RealWild",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/realwild.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/realwild.m3u8",
-      "category": "Lifestyle/Doc",
-      "logo": "https://i.postimg.cc/6qtkSHSF/Hridoy-TV-new-channels-(31).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": true,
-      "newUntil": null,
-      "order": 445
-    },
-    {
-      "name": "Adventure Earth",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/adventureearth.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/adventureearth.m3u8",
-      "category": "Lifestyle/Doc",
-      "logo": "https://i.postimg.cc/GtdWNMNV/Hridoy-TV-new-channels-(30).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": true,
-      "newUntil": null,
-      "order": 446
     }
   ]
 }
