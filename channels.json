@@ -1669,69 +1669,6 @@
       "order": 455
     },
     {
-      "name": "ATN Music",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/atnmusic.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/atnmusic.m3u8",
-      "category": "Other",
-      "logo": "https://i.postimg.cc/5NgbMT0W/Resized-Image-2026-06-25-11-01-24-2768-2.webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 458
-    },
-    {
-      "name": "Bengali Beats",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/banglabeats.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/banglabeats.m3u8",
-      "category": "Other",
-      "logo": "https://i.postimg.cc/pVp7fTk5/In-Shot-20260811-121707465.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 459
-    },
-    {
-      "name": "Channel 16",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/channel16.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/channel16.m3u8",
-      "category": "Other",
-      "logo": "https://i.postimg.cc/zfNm3D3f/Hridoy-TV-new-(4).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 460
-    },
-    {
       "name": "Music Bangla",
       "type": "custom",
       "wantedSources": [],
@@ -1751,70 +1688,6 @@
       "isNew": false,
       "newUntil": null,
       "order": 461
-    },
-    {
-      "name": "Sangeet Bangla",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://csockets.hellohridoy.workers.dev/sangeet bangla.m3u8",
-        "https://proxy.hridoytv.workers.dev/sangeetbangla.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://csockets.hellohridoy.workers.dev/sangeet bangla.m3u8",
-      "category": "Other",
-      "logo": "https://i.postimg.cc/jdctrmjG/Resized-Image-2026-06-25-11-01-25-8950-3.webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 462
-    },
-    {
-      "name": "Moon TV Bangla",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://pro.hridoytv-pro.workers.dev/live/3298.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://pro.hridoytv-pro.workers.dev/live/3298.m3u8",
-      "category": "Other",
-      "logo": "https://i.postimg.cc/qv9SXCZv/Resized-Image-2026-09-08-15-17-05-8516-1.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 463
-    },
-    {
-      "name": "Zodiak TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/zodiaktv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/zodiaktv.m3u8",
-      "category": "Other",
-      "logo": "https://i.postimg.cc/hv5f0XXh/In-Shot-20260828-210021919.jpg",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 464
     },
     {
       "name": "Rana cable Music",
@@ -1878,27 +1751,6 @@
       "isNew": true,
       "newUntil": null,
       "order": 469
-    },
-    {
-      "name": "B4U music",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy2.hridoytvstream.workers.dev/b4umusic.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy2.hridoytvstream.workers.dev/b4umusic.m3u8",
-      "category": "Other",
-      "logo": "https://i.postimg.cc/L5RHQG8x/hridoytvgate-(7).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 470
     },
     {
       "name": "Zoom",
@@ -2027,27 +1879,6 @@
       "order": 476
     },
     {
-      "name": "Pitaara",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/pitaara.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/pitaara.m3u8",
-      "category": "Other",
-      "logo": "https://i.postimg.cc/Y9CRj3YL/Hridoy-TV-pro-(79).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 477
-    },
-    {
       "name": "Sana Music",
       "type": "custom",
       "wantedSources": [],
@@ -2090,69 +1921,6 @@
       "order": 479
     },
     {
-      "name": "Oye Music",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://pro.hridoytv-pro.workers.dev/live/2936.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://pro.hridoytv-pro.workers.dev/live/2936.m3u8",
-      "category": "Other",
-      "logo": "https://i.postimg.cc/htVpYhKD/Hridoy-TV-pro-(51).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 480
-    },
-    {
-      "name": "Sun Gemini Music",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/sungeminimusic.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/sungeminimusic.m3u8",
-      "category": "Other",
-      "logo": "https://i.postimg.cc/sxc3kKMH/hridoytvgate-(10).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 481
-    },
-    {
-      "name": "7s Music",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/7smusic.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/7smusic.m3u8",
-      "category": "Other",
-      "logo": "https://i.postimg.cc/FzZhMGYG/hridoytvgate-(8).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 482
-    },
-    {
       "name": "7x Music",
       "type": "custom",
       "wantedSources": [],
@@ -2172,27 +1940,6 @@
       "isNew": true,
       "newUntil": null,
       "order": 483
-    },
-    {
-      "name": "Only Music",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/onlymusic.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/onlymusic.m3u8",
-      "category": "Other",
-      "logo": "https://i.postimg.cc/PJhtV05c/hridoytvgate-(9).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 484
     },
     {
       "name": "Yrf Music",
@@ -2277,48 +2024,6 @@
       "isNew": false,
       "newUntil": null,
       "order": 489
-    },
-    {
-      "name": "Village Cooking Channel",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/villagecooking.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/villagecooking.m3u8",
-      "category": "Other",
-      "logo": "https://i.postimg.cc/KvfxywY6/Resized-Image-2026-06-25-11-01-23-1010-1.webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 490
-    },
-    {
-      "name": "5 Minutes Crafts",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/5mincrafts.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/5mincrafts.m3u8",
-      "category": "Other",
-      "logo": "https://i.postimg.cc/cHgXsjRp/Hridoy-TV-new-channel-(12).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 491
     }
   ]
 }
