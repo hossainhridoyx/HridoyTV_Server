@@ -22,27 +22,6 @@
       "isNew": false,
       "newUntil": null,
       "order": 47
-    },
-    {
-      "name": "Animal Planet",
-      "type": "wanted",
-      "wantedSources": [],
-      "customMatchNames": [
-        "tbd::Animal planet"
-      ],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "",
-      "category": "Lifestyle/Doc",
-      "logo": "https://i.postimg.cc/PJ4tm75Y/Hridoy-TV-HD-channel-(2).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 415
     }
   ],
   "customChannels": [
@@ -1312,6 +1291,69 @@
       "order": 409
     },
     {
+      "name": "Animal Planet",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/animalplanet1.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/animalplanet1.m3u8",
+      "category": "Lifestyle/Doc",
+      "logo": "https://i.postimg.cc/PJ4tm75Y/Hridoy-TV-HD-channel-(2).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 415
+    },
+    {
+      "name": "Animal Planet HD",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/animalplanet2.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/animalplanet2.m3u8",
+      "category": "Lifestyle/Doc",
+      "logo": "https://i.postimg.cc/rpKwFP3S/Hridoy-TV-channel-(17).webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 416
+    },
+    {
+      "name": "Discovery English",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/discoveryhd.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/discoveryhd.m3u8",
+      "category": "Lifestyle/Doc",
+      "logo": "https://i.postimg.cc/dQ2JGRYc/Resized-Image-2026-08-13-12-50-01-5406-4.webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 417
+    },
+    {
       "name": "National Geographic HD",
       "type": "custom",
       "wantedSources": [],
@@ -1354,25 +1396,25 @@
       "order": 424
     },
     {
-      "name": "Discovery Asia",
+      "name": "Discover China",
       "type": "custom",
       "wantedSources": [],
       "customMatchNames": [],
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://proxy.hridoytv.workers.dev/discoveryasia.m3u8"
+        "https://proxy.hridoytv.workers.dev/discoverychina.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/discoveryasia.m3u8",
+      "url": "https://proxy.hridoytv.workers.dev/discoverychina.m3u8",
       "category": "Lifestyle/Doc",
-      "logo": "https://i.postimg.cc/VNdkLVp5/Hridoy-TV-channel-(7).webp",
+      "logo": "https://i.postimg.cc/0Nby2BFw/Hridoy-TV-channel-(11).webp",
       "enabled": true,
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 425
+      "order": 429
     },
     {
       "name": "Discover Pakistan",
