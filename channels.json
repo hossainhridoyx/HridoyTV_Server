@@ -1417,27 +1417,6 @@
       "order": 70
     },
     {
-      "name": "Discover China",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/discoverychina.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/discoverychina.m3u8",
-      "category": "Lifestyle/Doc",
-      "logo": "https://i.postimg.cc/0Nby2BFw/Hridoy-TV-channel-(11).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 71
-    },
-    {
       "name": "Discover Pakistan",
       "type": "custom",
       "wantedSources": [],
@@ -1520,6 +1499,27 @@
       "isNew": true,
       "newUntil": null,
       "order": 75
+    },
+    {
+      "name": "Outdoor Channel",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/outdoorchannel.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/outdoorchannel.m3u8",
+      "category": "Lifestyle/Doc",
+      "logo": "https://i.postimg.cc/HxwG6GSt/Hridoy-TV-new-channels-(13).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": true,
+      "newUntil": null,
+      "order": 76
     }
   ]
 }
