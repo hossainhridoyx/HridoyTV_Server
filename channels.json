@@ -1627,6 +1627,48 @@
       "order": 91
     },
     {
+      "name": "Al Jazeera",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://wpu.hridoytv-direct.workers.dev/alje.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://wpu.hridoytv-direct.workers.dev/alje.m3u8",
+      "category": "News",
+      "logo": "https://i.postimg.cc/T3bsd7vy/Hridoy-TV-international-(3).webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 191
+    },
+    {
+      "name": "DW",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/dwnews.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/dwnews.m3u8",
+      "category": "News",
+      "logo": "https://i.postimg.cc/xTh7SrhL/Hridoy-TV-international-(2).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 197
+    },
+    {
       "name": "Islamic TV",
       "type": "custom",
       "wantedSources": [],
