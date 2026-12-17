@@ -42,112 +42,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 90
-    },
-    {
-      "name": "S Bangla TV",
-      "type": "wanted",
-      "wantedSources": [],
-      "customMatchNames": [
-        "jsbd:: s Bangla tv"
-      ],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/FsQqPB1P/In-Shot-20260904-211315320.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 235
-    },
-    {
-      "name": "USB 24 News",
-      "type": "wanted",
-      "wantedSources": [],
-      "customMatchNames": [
-        "jsbd:: usb tv"
-      ],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/y69FN9QJ/Usb-Hridoy-TV.jpg",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 239
-    },
-    {
-      "name": "Magic Bangla TV",
-      "type": "wanted",
-      "wantedSources": [],
-      "customMatchNames": [
-        "jsbd:: magic bangla tv"
-      ],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "",
-      "category": "Bangla",
-      "logo": "https://i.ibb.co.com/FLcSY5Vn/Hridoy-TV-new-bd-channel-2.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 241
-    },
-    {
-      "name": "Biswa Bangla World TV",
-      "type": "wanted",
-      "wantedSources": [],
-      "customMatchNames": [
-        "jsbd:: Biswa Bangla World TV"
-      ],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "",
-      "category": "Bangla",
-      "logo": "https://i.ibb.co.com/jjKhkmv/Hridoy-TV-new-bd-channel-1.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 242
-    },
-    {
-      "name": "America Bangla Channel",
-      "type": "wanted",
-      "wantedSources": [],
-      "customMatchNames": [
-        "jsbd:: america bangla channel"
-      ],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "",
-      "category": "Bangla",
-      "logo": "https://i.ibb.co.com/XxP6LhMk/Hridoy-TV-new-bd-channel-3.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 243
+      "order": 96
     },
     {
       "name": "MTV",
@@ -1310,6 +1205,132 @@
       "order": 64
     },
     {
+      "name": "Channel 52",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy2.hridoytvstream.workers.dev/channel52.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy2.hridoytvstream.workers.dev/channel52.m3u8",
+      "category": "Bangla",
+      "logo": "https://i.postimg.cc/MHDzCtcq/hridoytvgate-(15).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 65
+    },
+    {
+      "name": "Deshe Bideahe TV",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/deshebideahe.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/deshebideahe.m3u8",
+      "category": "Bangla",
+      "logo": "https://i.postimg.cc/wxSjBT1g/Hridoy-TV-bangla-(21).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 66
+    },
+    {
+      "name": "Jonmobhumi TV",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/jonmobhumitv.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/jonmobhumitv.m3u8",
+      "category": "Bangla",
+      "logo": "https://i.postimg.cc/J79zh4Gp/Hridoy-TV-bangla-(6).webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 67
+    },
+    {
+      "name": "Galaxy TV",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://wpu.hridoytv-direct.workers.dev/galaxytv.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://wpu.hridoytv-direct.workers.dev/galaxytv.m3u8",
+      "category": "Bangla",
+      "logo": "https://i.postimg.cc/fW6RbTV4/Hridoy-TV-bangla-(16).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 68
+    },
+    {
+      "name": "Ja TV",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://wpu.hridoytv-direct.workers.dev/jatv.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://wpu.hridoytv-direct.workers.dev/jatv.m3u8",
+      "category": "Bangla",
+      "logo": "https://i.postimg.cc/zDLf5RX2/Hridoy-TV-bangla-(2).webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 69
+    },
+    {
+      "name": "Channel Europe",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/channeleurope.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/channeleurope.m3u8",
+      "category": "Bangla",
+      "logo": "https://i.postimg.cc/G3ZmphHq/Hridoy-TV-bangla-(8).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 70
+    },
+    {
       "name": "T sports",
       "type": "custom",
       "wantedSources": [],
@@ -1328,7 +1349,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 65
+      "order": 71
     },
     {
       "name": "T sports 2",
@@ -1349,7 +1370,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 66
+      "order": 72
     },
     {
       "name": "PTV sports",
@@ -1370,7 +1391,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 67
+      "order": 73
     },
     {
       "name": "A sports",
@@ -1391,7 +1412,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 68
+      "order": 74
     },
     {
       "name": "Ten cricket",
@@ -1412,7 +1433,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 71
+      "order": 77
     },
     {
       "name": "Sony Ten 2",
@@ -1433,7 +1454,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 73
+      "order": 79
     },
     {
       "name": "Sony Ten 5",
@@ -1454,7 +1475,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 74
+      "order": 80
     },
     {
       "name": "Colors Cineplex",
@@ -1475,7 +1496,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 75
+      "order": 81
     },
     {
       "name": "Sony Max HD",
@@ -1496,7 +1517,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 76
+      "order": 82
     },
     {
       "name": "Sony Max 2",
@@ -1517,7 +1538,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 77
+      "order": 83
     },
     {
       "name": "Sony Pix",
@@ -1538,7 +1559,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 78
+      "order": 84
     },
     {
       "name": "Zee Cinema",
@@ -1559,7 +1580,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 79
+      "order": 85
     },
     {
       "name": "ZEE Action",
@@ -1580,7 +1601,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 80
+      "order": 86
     },
     {
       "name": "Sony Yay",
@@ -1601,7 +1622,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 81
+      "order": 87
     },
     {
       "name": "Cartoon Network",
@@ -1622,7 +1643,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 82
+      "order": 88
     },
     {
       "name": "Discovery Kids",
@@ -1643,7 +1664,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 83
+      "order": 89
     },
     {
       "name": "ZB Cartoon",
@@ -1664,7 +1685,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 84
+      "order": 90
     },
     {
       "name": "Duck TV",
@@ -1685,7 +1706,7 @@
       "pinned": true,
       "isNew": true,
       "newUntil": null,
-      "order": 85
+      "order": 91
     },
     {
       "name": "Pop",
@@ -1706,7 +1727,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 86
+      "order": 92
     },
     {
       "name": "Zoo Moo",
@@ -1729,7 +1750,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 87
+      "order": 93
     },
     {
       "name": "Power Kids Cartoon",
@@ -1750,7 +1771,7 @@
       "pinned": false,
       "isNew": true,
       "newUntil": null,
-      "order": 88
+      "order": 94
     },
     {
       "name": "Niki Kids",
@@ -1771,7 +1792,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 91
+      "order": 97
     },
     {
       "name": "Kiddo plus",
@@ -1792,7 +1813,7 @@
       "pinned": true,
       "isNew": true,
       "newUntil": null,
-      "order": 92
+      "order": 98
     },
     {
       "name": "Minika Go",
@@ -1813,7 +1834,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 93
+      "order": 99
     },
     {
       "name": "Smurf TV",
@@ -1834,7 +1855,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 94
+      "order": 100
     },
     {
       "name": "Mr. Bean",
@@ -1855,7 +1876,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 95
+      "order": 101
     },
     {
       "name": "Sony entertainment",
@@ -1876,7 +1897,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 96
+      "order": 102
     },
     {
       "name": "Colors HD",
@@ -1897,7 +1918,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 97
+      "order": 103
     },
     {
       "name": "Star Plus",
@@ -1918,7 +1939,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 98
+      "order": 104
     },
     {
       "name": "Star Bharat",
@@ -1939,7 +1960,7 @@
       "pinned": true,
       "isNew": true,
       "newUntil": null,
-      "order": 99
+      "order": 105
     },
     {
       "name": "Zee TV",
@@ -1960,7 +1981,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 100
+      "order": 106
     },
     {
       "name": "Tarang TV",
@@ -1981,7 +2002,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 101
+      "order": 107
     },
     {
       "name": "Hum TV",
@@ -2002,7 +2023,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 102
+      "order": 108
     },
     {
       "name": "Hum Sitary",
@@ -2023,7 +2044,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 103
+      "order": 109
     },
     {
       "name": "Hum Masala",
@@ -2044,7 +2065,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 104
+      "order": 110
     },
     {
       "name": "And TV",
@@ -2065,7 +2086,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 105
+      "order": 111
     },
     {
       "name": "Zing",
@@ -2086,7 +2107,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 106
+      "order": 112
     },
     {
       "name": "Dangal",
@@ -2107,7 +2128,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 107
+      "order": 113
     },
     {
       "name": "Dangal 2",
@@ -2128,7 +2149,7 @@
       "pinned": true,
       "isNew": true,
       "newUntil": null,
-      "order": 108
+      "order": 114
     },
     {
       "name": "Animal Planet",
@@ -2149,7 +2170,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 109
+      "order": 115
     },
     {
       "name": "Animal Planet HD",
@@ -2170,7 +2191,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 110
+      "order": 116
     },
     {
       "name": "Discovery English",
@@ -2191,7 +2212,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 111
+      "order": 117
     },
     {
       "name": "National Geographic HD",
@@ -2212,7 +2233,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 112
+      "order": 118
     },
     {
       "name": "History TV",
@@ -2233,7 +2254,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 113
+      "order": 119
     },
     {
       "name": "Discover Pakistan",
@@ -2254,7 +2275,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 115
+      "order": 121
     },
     {
       "name": "Travel Xp",
@@ -2275,7 +2296,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 116
+      "order": 122
     },
     {
       "name": "Safari",
@@ -2296,7 +2317,7 @@
       "pinned": false,
       "isNew": true,
       "newUntil": null,
-      "order": 118
+      "order": 124
     },
     {
       "name": "4k Travel TV",
@@ -2317,7 +2338,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 119
+      "order": 125
     },
     {
       "name": "CGTN document",
@@ -2338,784 +2359,7 @@
       "pinned": false,
       "isNew": true,
       "newUntil": null,
-      "order": 120
-    },
-    {
-      "name": "Community TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/ctvusa.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/ctvusa.m3u8",
-      "category": "Bangla",
-      "logo": "https://iili.io/n9dEvIV.md.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 234
-    },
-    {
-      "name": "Matribhumi TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/matribhumi.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/matribhumi.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/8P2b1GgX/In-Shot-20260820-012700583.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 236
-    },
-    {
-      "name": "Milinium TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/millenniumtv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/millenniumtv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/SRPRvPgS/In-Shot-20260815-130532076.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 237
-    },
-    {
-      "name": "Amar Bangla 24",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/amarbangla24.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/amarbangla24.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/CLbV9Ydr/Resized-Image-2026-08-09-12-00-06-6081-3.webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 238
-    },
-    {
-      "name": "Desh Bangla TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/deshbanglatv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/deshbanglatv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/Fs0Qwm1T/Resized-Image-2026-08-09-12-00-05-1963-2.webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 240
-    },
-    {
-      "name": "Probashi TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://csockets.hellohridoy.workers.dev/probashitv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://csockets.hellohridoy.workers.dev/probashitv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/xdRg07Jq/Hridoy-TV-pro-(73).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 244
-    },
-    {
-      "name": "DTV USA",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/dtvusa.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/dtvusa.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/0jdcdt2V/In-Shot-20260809-120606005.jpg",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 245
-    },
-    {
-      "name": "Enter TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/entertv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/entertv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/j5pvCXvJ/Hridoy-TV-new-channel-(26).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 246
-    },
-    {
-      "name": "Toroni24 TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://wpu.hridoytv-direct.workers.dev/toroni24tv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://wpu.hridoytv-direct.workers.dev/toroni24tv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/fbs4kWkT/Hridoy-TV-new-(3).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 247
-    },
-    {
-      "name": "Ion TV UK",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/iontvuk.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/iontvuk.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/GpR0939m/Hridoy-TV-new-(5).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 248
-    },
-    {
-      "name": "Banglar Konta 24",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/banglarkontho24.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/banglarkontho24.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/mr6mWR9G/Hridoy-TV-new-channel-(1).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 249
-    },
-    {
-      "name": "Biswa Bangla 24",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/biswabangla24.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/biswabangla24.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/TPHtvGbM/Hridoy-TV-new-channel-(2).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 250
-    },
-    {
-      "name": "Bortoman TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/bortomantv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/bortomantv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/0NHV1xSg/Hridoy-TV-new-channel-(3).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 251
-    },
-    {
-      "name": "Ayna TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/aynatv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/aynatv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/rpYf2crB/Hridoy-TV-new-channel-(4).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 252
-    },
-    {
-      "name": "Modhupur News 24",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/modhupurnews24.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/modhupurnews24.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/pThq27f1/Hridoy-TV-new-channel-(6).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 253
-    },
-    {
-      "name": "Ruposhi Bangla TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/ruposhibanglatv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/ruposhibanglatv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/j5wZs9Hm/Hridoy-TV-new-channel-(8).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 254
-    },
-    {
-      "name": "Prime Ten TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/primetv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/primetv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/Dftwzy8N/Hridoy-TV-bangla-(11).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 255
-    },
-    {
-      "name": "Channel 52",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy2.hridoytvstream.workers.dev/channel52.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy2.hridoytvstream.workers.dev/channel52.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/MHDzCtcq/hridoytvgate-(15).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 256
-    },
-    {
-      "name": "Deshe Bideahe TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/deshebideahe.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/deshebideahe.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/wxSjBT1g/Hridoy-TV-bangla-(21).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 257
-    },
-    {
-      "name": "Jonmobhumi TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/jonmobhumitv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/jonmobhumitv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/J79zh4Gp/Hridoy-TV-bangla-(6).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 258
-    },
-    {
-      "name": "Galaxy TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://wpu.hridoytv-direct.workers.dev/galaxytv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://wpu.hridoytv-direct.workers.dev/galaxytv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/fW6RbTV4/Hridoy-TV-bangla-(16).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 259
-    },
-    {
-      "name": "Thikana TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/thikanatv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/thikanatv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/tRL4gCYf/Hridoy-TV-bangla-(13).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 260
-    },
-    {
-      "name": "CBN TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/cbntv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/cbntv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/44rx3NmP/Hridoy-TV-bangla-(7).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 261
-    },
-    {
-      "name": "Citizen TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/citizentv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/citizentv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/T2Z3PYK6/Hridoy-TV-bangla-(18).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 262
-    },
-    {
-      "name": "US BD TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/usbdtv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/usbdtv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/667QwG5j/Hridoy-TV-bangla-(4).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 263
-    },
-    {
-      "name": "NRB TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/nrbtv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/nrbtv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/PfLqh8r6/Hridoy-TV-bangla-(3).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 264
-    },
-    {
-      "name": "Ja TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://wpu.hridoytv-direct.workers.dev/jatv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://wpu.hridoytv-direct.workers.dev/jatv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/zDLf5RX2/Hridoy-TV-bangla-(2).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 265
-    },
-    {
-      "name": "EP TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/eptv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/eptv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/9XvQfFD2/Hridoy-TV-bangla-(19).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 266
-    },
-    {
-      "name": "Jhankar TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/jhankartv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/jhankartv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/Vs3kNLdF/Hridoy-TV-bangla-(5).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 267
-    },
-    {
-      "name": "Alpona TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/alponatv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/alponatv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/wxSjBT18/Hridoy-TV-bangla-(17).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 268
-    },
-    {
-      "name": "TIME TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/timetv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/timetv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/mZ0gr2tv/Hridoy-TV-bangla-(15).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 269
-    },
-    {
-      "name": "Bangla One",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/banglaone.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/banglaone.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/zD9GfXV2/Hridoy-TV-bangla-(10).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 270
-    },
-    {
-      "name": "Unmochon TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://jbd.hossainhridoy.workers.dev/unmochontv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://jbd.hossainhridoy.workers.dev/unmochontv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/HWfkLsVf/Hridoy-TV-bangla-(14).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 271
-    },
-    {
-      "name": "News 21",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "http://103.190.133.68:1935/news21live/live/playlist.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/667QwG5m/Hridoy-TV-bangla-(1).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 272
-    },
-    {
-      "name": "Channel Europe",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/channeleurope.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/channeleurope.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/G3ZmphHq/Hridoy-TV-bangla-(8).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 273
-    },
-    {
-      "name": "Vision24",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/vision24.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/vision24.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/FRFxSqwM/In-Shot-20260825-122112946.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 274
-    },
-    {
-      "name": "Shikhor TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://wpu.hridoytv-direct.workers.dev/shikortv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://wpu.hridoytv-direct.workers.dev/shikortv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/bYKwvNs4/Hridoy-TV-bangla-(12).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 275
+      "order": 126
     },
     {
       "name": "Islamic TV",
