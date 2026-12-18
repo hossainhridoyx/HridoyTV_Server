@@ -1949,11 +1949,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://proxy.hridoytv.workers.dev/starbharat.m3u8"
+        "https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/chunklist_b2628000.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/starbharat.m3u8",
+      "url": "https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/chunklist_b2628000.m3u8",
       "category": "Entertainment",
       "logo": "https://i.postimg.cc/y6rQgwfY/Hridoy-TV-pro-(22).webp",
       "enabled": true,
