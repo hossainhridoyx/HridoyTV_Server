@@ -259,6 +259,27 @@
       "order": 9
     },
     {
+      "name": "Somoy TV",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/somoytv6.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/somoytv6.m3u8",
+      "category": "News",
+      "logo": "https://i.postimg.cc/fTkfzcV4/Resized-Image-2026-07-20-20-31-04-6031-2.webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 10
+    },
+    {
       "name": "Jamuna TV",
       "type": "custom",
       "wantedSources": [],
@@ -341,6 +362,69 @@
       "isNew": false,
       "newUntil": null,
       "order": 14
+    },
+    {
+      "name": "News24",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/news242.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/news242.m3u8",
+      "category": "News",
+      "logo": "https://i.ibb.co/b8ywL7x/bcc903b58b02.jpg",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 15
+    },
+    {
+      "name": "DBC News",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/dbcnews2.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/dbcnews2.m3u8",
+      "category": "News",
+      "logo": "https://i.ibb.co/LhCqzJ9Y/fffb2c26748a.jpg",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 16
+    },
+    {
+      "name": "ATN News",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/atnnews.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/atnnews.m3u8",
+      "category": "News",
+      "logo": "https://i.ibb.co/VcskTLZm/f3b81cfc5c20.jpg",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 17
     },
     {
       "name": "Channel 1",
