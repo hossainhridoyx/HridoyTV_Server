@@ -2446,6 +2446,111 @@
       "order": 127
     },
     {
+      "name": "Khushboo Bangla",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/khushboobangla.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/khushboobangla.m3u8",
+      "category": "Indian Bangla",
+      "logo": "https://i.ibb.co/Kckb55g4/6b5faf74bc3e.jpg",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 289
+    },
+    {
+      "name": "Bhi channel",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/bhichannel.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/bhichannel.m3u8",
+      "category": "Indian Bangla",
+      "logo": "https://i.postimg.cc/fRBbCVmL/Resized-Image-2026-06-24-03-20-00-4081-1.webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 294
+    },
+    {
+      "name": "Upohar Bangla",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/upoharbangla.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/upoharbangla.m3u8",
+      "category": "Indian Bangla",
+      "logo": "https://i.postimg.cc/MHdyJZXg/In-Shot-20260811-131056861.jpg",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 304
+    },
+    {
+      "name": "JTV Bangla",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://csockets.hellohridoy.workers.dev/jtvbangla.ts"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://csockets.hellohridoy.workers.dev/jtvbangla.ts",
+      "category": "Indian Bangla",
+      "logo": "https://i.postimg.cc/44jS6q6s/Hridoy-TV-(2).jpg",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 305
+    },
+    {
+      "name": "B Prime Bangla",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/bprimebangla.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/bprimebangla.m3u8",
+      "category": "Indian Bangla",
+      "logo": "https://i.postimg.cc/nh1cFzSf/Resized-Image-2026-09-03-18-21-08-9832-1.webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 313
+    },
+    {
       "name": "Islamic TV",
       "type": "custom",
       "wantedSources": [],
