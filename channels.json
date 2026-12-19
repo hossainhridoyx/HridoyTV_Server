@@ -392,11 +392,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://proxy.hridoytv.workers.dev/dbcnews2.m3u8"
+        "https://tvsen6.aynaott.com/pF66TkzxfnunSFSdS/index.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/dbcnews2.m3u8",
+      "url": "https://tvsen6.aynaott.com/pF66TkzxfnunSFSdS/index.m3u8",
       "category": "News",
       "logo": "https://i.ibb.co/LhCqzJ9Y/fffb2c26748a.jpg",
       "enabled": true,
