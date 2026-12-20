@@ -42,7 +42,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 107
+      "order": 108
     },
     {
       "name": "MTV",
@@ -1858,6 +1858,27 @@
       "order": 95
     },
     {
+      "name": "And pictures",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8",
+      "category": "Movies",
+      "logo": "https://i.postimg.cc/x1RQpZ9K/Hridoy-TV-channel-(10).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 96
+    },
+    {
       "name": "Sony Yay",
       "type": "custom",
       "wantedSources": [],
@@ -1876,7 +1897,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 96
+      "order": 97
     },
     {
       "name": "Cartoon Network",
@@ -1897,7 +1918,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 97
+      "order": 98
     },
     {
       "name": "Cartoon Network HD+",
@@ -1918,7 +1939,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 98
+      "order": 99
     },
     {
       "name": "Discovery Kids",
@@ -1939,7 +1960,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 99
+      "order": 100
     },
     {
       "name": "Pogo",
@@ -1960,7 +1981,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 100
+      "order": 101
     },
     {
       "name": "ZB Cartoon",
@@ -1981,7 +2002,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 101
+      "order": 102
     },
     {
       "name": "Duck TV",
@@ -2002,7 +2023,7 @@
       "pinned": true,
       "isNew": true,
       "newUntil": null,
-      "order": 102
+      "order": 103
     },
     {
       "name": "Pop",
@@ -2023,7 +2044,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 103
+      "order": 104
     },
     {
       "name": "Zoo Moo",
@@ -2046,7 +2067,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 104
+      "order": 105
     },
     {
       "name": "Power Kids Cartoon",
@@ -2067,7 +2088,7 @@
       "pinned": false,
       "isNew": true,
       "newUntil": null,
-      "order": 105
+      "order": 106
     },
     {
       "name": "Niki Kids",
@@ -2088,7 +2109,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 108
+      "order": 109
     },
     {
       "name": "Kiddo plus",
@@ -2109,7 +2130,7 @@
       "pinned": true,
       "isNew": true,
       "newUntil": null,
-      "order": 109
+      "order": 110
     },
     {
       "name": "Minika Go",
@@ -2130,7 +2151,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 110
+      "order": 111
     },
     {
       "name": "Smurf TV",
@@ -2151,7 +2172,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 111
+      "order": 112
     },
     {
       "name": "Mr. Bean",
@@ -2172,7 +2193,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 112
+      "order": 113
     },
     {
       "name": "Sony entertainment",
@@ -2193,7 +2214,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 113
+      "order": 114
     },
     {
       "name": "Colors HD",
@@ -2214,7 +2235,28 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 114
+      "order": 115
+    },
+    {
+      "name": "Colors Super",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://skym3u-play.hridoytvx.workers.dev/colorssuper.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://skym3u-play.hridoytvx.workers.dev/colorssuper.m3u8",
+      "category": "Entertainment",
+      "logo": "https://i.postimg.cc/7PQsGpBZ/Hridoy-TV-pro-(23).webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": true,
+      "newUntil": null,
+      "order": 116
     },
     {
       "name": "Star Plus",
@@ -2235,7 +2277,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 115
+      "order": 117
     },
     {
       "name": "Star Bharat",
@@ -2256,7 +2298,7 @@
       "pinned": true,
       "isNew": true,
       "newUntil": null,
-      "order": 116
+      "order": 118
     },
     {
       "name": "Zee TV",
@@ -2277,7 +2319,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 117
+      "order": 119
     },
     {
       "name": "Tarang TV",
@@ -2298,7 +2340,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 118
+      "order": 120
     },
     {
       "name": "Hum TV",
@@ -2319,7 +2361,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 119
+      "order": 121
     },
     {
       "name": "Hum Sitary",
@@ -2340,7 +2382,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 120
+      "order": 122
     },
     {
       "name": "Hum Masala",
@@ -2361,7 +2403,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 121
+      "order": 123
     },
     {
       "name": "And TV",
@@ -2382,7 +2424,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 122
+      "order": 124
     },
     {
       "name": "Zing",
@@ -2403,7 +2445,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 123
+      "order": 125
     },
     {
       "name": "Dangal",
@@ -2424,7 +2466,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 124
+      "order": 126
     },
     {
       "name": "Dangal 2",
@@ -2445,7 +2487,7 @@
       "pinned": true,
       "isNew": true,
       "newUntil": null,
-      "order": 125
+      "order": 127
     },
     {
       "name": "Animal Planet",
@@ -2466,7 +2508,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 126
+      "order": 128
     },
     {
       "name": "Animal Planet HD",
@@ -2487,7 +2529,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 127
+      "order": 129
     },
     {
       "name": "Discovery English",
@@ -2508,7 +2550,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 128
+      "order": 130
     },
     {
       "name": "National Geographic HD",
@@ -2529,7 +2571,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 129
+      "order": 131
     },
     {
       "name": "History TV",
@@ -2550,7 +2592,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 130
+      "order": 132
     },
     {
       "name": "Discover Pakistan",
@@ -2571,7 +2613,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 132
+      "order": 134
     },
     {
       "name": "Travel Xp",
@@ -2592,7 +2634,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 133
+      "order": 135
     },
     {
       "name": "Safari",
@@ -2613,7 +2655,7 @@
       "pinned": false,
       "isNew": true,
       "newUntil": null,
-      "order": 135
+      "order": 137
     },
     {
       "name": "4k Travel TV",
@@ -2634,7 +2676,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 136
+      "order": 138
     },
     {
       "name": "CGTN document",
@@ -2655,7 +2697,7 @@
       "pinned": false,
       "isNew": true,
       "newUntil": null,
-      "order": 137
+      "order": 139
     },
     {
       "name": "Islamic TV",
