@@ -515,27 +515,6 @@
       "order": 24
     },
     {
-      "name": "ATN News",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/atnnews.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/atnnews.m3u8",
-      "category": "News",
-      "logo": "https://i.ibb.co/VcskTLZm/f3b81cfc5c20.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 25
-    },
-    {
       "name": "Channel 1",
       "type": "custom",
       "wantedSources": [],
