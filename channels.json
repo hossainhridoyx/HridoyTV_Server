@@ -1606,6 +1606,27 @@
       "order": 81
     },
     {
+      "name": "A sports",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/asports-s.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/asports-s.m3u8",
+      "category": "Sports",
+      "logo": "https://i.postimg.cc/T35zN6bL/A-sports-Hridoy-TV.jpg",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 82
+    },
+    {
       "name": "Willow",
       "type": "custom",
       "wantedSources": [],
@@ -1634,11 +1655,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=in_star_sports_3&sm=.m3u8"
+        "https://proxy.hridoytv.workers.dev/starsports3-s.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=in_star_sports_3&sm=.m3u8",
+      "url": "https://proxy.hridoytv.workers.dev/starsports3-s.m3u8",
       "category": "Sports",
       "logo": "https://i.postimg.cc/7PX2ygnb/In-Shot-20260820-115233215.jpg",
       "enabled": true,
