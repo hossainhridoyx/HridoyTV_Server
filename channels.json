@@ -978,27 +978,6 @@
       "order": 51
     },
     {
-      "name": "NTV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/ntv2.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/ntv2.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.ibb.co/99T05yyw/fe2bed6ac5af.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 52
-    },
-    {
       "name": "Ekushey TV",
       "type": "custom",
       "wantedSources": [],
