@@ -880,11 +880,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://proxy.hridoytv.workers.dev/channeli3.m3u8"
+        "https://proxy.hridoytv.workers.dev/channeli2.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/channeli3.m3u8",
+      "url": "https://proxy.hridoytv.workers.dev/channeli2.m3u8",
       "category": "Bangla",
       "logo": "https://i.postimg.cc/qRMbVZZS/Hridoy-TV-Bangla-channel-(3).webp",
       "enabled": true,
