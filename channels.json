@@ -1336,27 +1336,6 @@
       "order": 72
     },
     {
-      "name": "Me TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/metv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/metv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/c1VLJ4r9/Hridoy-TV-bangla-(9).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 73
-    },
-    {
       "name": "Sananda TV",
       "type": "custom",
       "wantedSources": [],
@@ -1462,27 +1441,6 @@
       "order": 78
     },
     {
-      "name": "Ja TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://wpu.hridoytv-direct.workers.dev/jatv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://wpu.hridoytv-direct.workers.dev/jatv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/zDLf5RX2/Hridoy-TV-bangla-(2).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 79
-    },
-    {
       "name": "Channel Europe",
       "type": "custom",
       "wantedSources": [],
@@ -1566,27 +1524,6 @@
       "isNew": false,
       "newUntil": null,
       "order": 83
-    },
-    {
-      "name": "A sports",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/asports-s.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/asports-s.m3u8",
-      "category": "Sports",
-      "logo": "https://i.postimg.cc/T35zN6bL/A-sports-Hridoy-TV.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 84
     },
     {
       "name": "Willow",
@@ -3019,27 +2956,6 @@
       "order": 475
     },
     {
-      "name": "SteelBird Music",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy2.hridoytvstream.workers.dev/streelbirdmusic.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy2.hridoytvstream.workers.dev/streelbirdmusic.m3u8",
-      "category": "Other",
-      "logo": "https://i.postimg.cc/Fzm9CwHD/hridoytvgate-(6).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 476
-    },
-    {
       "name": "Balle Balle TV",
       "type": "custom",
       "wantedSources": [],
@@ -3101,27 +3017,6 @@
       "isNew": false,
       "newUntil": null,
       "order": 480
-    },
-    {
-      "name": "7x Music",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/7xmusic.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/7xmusic.m3u8",
-      "category": "Other",
-      "logo": "https://i.postimg.cc/bJxXmXCh/Hridoy-TV-new-channels-(26).webp",
-      "enabled": true,
-      "pinned": true,
-      "isNew": true,
-      "newUntil": null,
-      "order": 484
     },
     {
       "name": "Yrf Music",
