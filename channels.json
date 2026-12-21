@@ -1420,27 +1420,6 @@
       "order": 77
     },
     {
-      "name": "Galaxy TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://wpu.hridoytv-direct.workers.dev/galaxytv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://wpu.hridoytv-direct.workers.dev/galaxytv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/fW6RbTV4/Hridoy-TV-bangla-(16).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 78
-    },
-    {
       "name": "Channel Europe",
       "type": "custom",
       "wantedSources": [],
@@ -1734,27 +1713,6 @@
       "isNew": true,
       "newUntil": null,
       "order": 96
-    },
-    {
-      "name": "Star gold HD",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "http://maxotts.maxdigitaltv.com/x-media/C103/master.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "http://maxotts.maxdigitaltv.com/x-media/C103/master.m3u8",
-      "category": "Movies",
-      "logo": "https://i.postimg.cc/GpzhTJZK/In-Shot-20260906-204109194.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": true,
-      "newUntil": null,
-      "order": 97
     },
     {
       "name": "Zee Cinema",
