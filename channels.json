@@ -1006,11 +1006,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://tvsen5.aynaott.com/ba47dHpDk3Sesdy/index.m3u8"
+        "https://proxy.hridoytv.workers.dev/rtv.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://tvsen5.aynaott.com/ba47dHpDk3Sesdy/index.m3u8",
+      "url": "https://proxy.hridoytv.workers.dev/rtv.m3u8",
       "category": "Bangla",
       "logo": "https://i.postimg.cc/85PKQn0Q/Hridoy-TV-Bangla-channel-(5).webp",
       "enabled": true,
