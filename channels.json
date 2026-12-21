@@ -1511,11 +1511,12 @@
       "customErrorEnabled": true,
       "customErrorMessage": "মাত্র 50 টাকা দিয়ে সকল প্রো চ্যানেল দেখুন। WhatsApp: 01953561473",
       "streams": [
+        "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts",
         "https://proxy.hridoytv.workers.dev/tsports.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/tsports.m3u8",
+      "url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts",
       "category": "Sports",
       "logo": "https://i.postimg.cc/X7XkjfpT/Resized-Image-2026-07-20-20-31-03-8994-1.webp",
       "enabled": true,
