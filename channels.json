@@ -2201,6 +2201,69 @@
       "order": 121
     },
     {
+      "name": "Sony Sab",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/sonysab.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/sonysab.m3u8",
+      "category": "Entertainment",
+      "logo": "https://i.postimg.cc/wB4BcVXG/Hridoy-TV-entertainment-channel-(7).webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 122
+    },
+    {
+      "name": "Sony Kal",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy2.hridoytvstream.workers.dev/sonykal.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy2.hridoytvstream.workers.dev/sonykal.m3u8",
+      "category": "Entertainment",
+      "logo": "https://i.postimg.cc/L5TmcvqR/hridoytvgate-(14).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 123
+    },
+    {
+      "name": "Sony Pal",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/sonypal.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/sonypal.m3u8",
+      "category": "Entertainment",
+      "logo": "https://i.postimg.cc/wxbfySWm/Hridoy-TV-pro-(26).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 124
+    },
+    {
       "name": "Colors HD",
       "type": "custom",
       "wantedSources": [],
@@ -2219,7 +2282,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 122
+      "order": 125
     },
     {
       "name": "Colors Super",
@@ -2240,7 +2303,7 @@
       "pinned": true,
       "isNew": true,
       "newUntil": null,
-      "order": 123
+      "order": 126
     },
     {
       "name": "Star Plus",
@@ -2261,7 +2324,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 124
+      "order": 127
     },
     {
       "name": "Star Bharat",
@@ -2282,7 +2345,7 @@
       "pinned": true,
       "isNew": true,
       "newUntil": null,
-      "order": 125
+      "order": 128
     },
     {
       "name": "Zee TV",
@@ -2303,7 +2366,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 126
+      "order": 129
     },
     {
       "name": "Tarang TV",
@@ -2324,7 +2387,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 127
+      "order": 130
     },
     {
       "name": "Hum TV",
@@ -2345,7 +2408,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 128
+      "order": 131
     },
     {
       "name": "Hum Sitary",
@@ -2366,7 +2429,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 129
+      "order": 132
     },
     {
       "name": "Hum Masala",
@@ -2387,7 +2450,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 130
+      "order": 133
     },
     {
       "name": "And TV",
@@ -2408,7 +2471,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 131
+      "order": 134
     },
     {
       "name": "Zing",
@@ -2429,7 +2492,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 132
+      "order": 135
     },
     {
       "name": "Dangal",
@@ -2450,7 +2513,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 133
+      "order": 136
     },
     {
       "name": "Dangal 2",
@@ -2471,7 +2534,7 @@
       "pinned": true,
       "isNew": true,
       "newUntil": null,
-      "order": 134
+      "order": 137
     },
     {
       "name": "Animal Planet",
@@ -2492,7 +2555,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 135
+      "order": 138
     },
     {
       "name": "Animal Planet HD",
@@ -2513,7 +2576,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 136
+      "order": 139
     },
     {
       "name": "Discovery English",
@@ -2534,7 +2597,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 137
+      "order": 140
     },
     {
       "name": "National Geographic HD",
@@ -2555,7 +2618,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 138
+      "order": 141
     },
     {
       "name": "History TV",
@@ -2576,7 +2639,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 139
+      "order": 142
     },
     {
       "name": "Discover Pakistan",
@@ -2597,7 +2660,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 141
+      "order": 144
     },
     {
       "name": "Travel Xp",
@@ -2618,7 +2681,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 142
+      "order": 145
     },
     {
       "name": "Safari",
@@ -2639,7 +2702,7 @@
       "pinned": false,
       "isNew": true,
       "newUntil": null,
-      "order": 144
+      "order": 147
     },
     {
       "name": "4k Travel TV",
@@ -2660,7 +2723,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 145
+      "order": 148
     },
     {
       "name": "CGTN document",
@@ -2681,7 +2744,7 @@
       "pinned": false,
       "isNew": true,
       "newUntil": null,
-      "order": 146
+      "order": 149
     },
     {
       "name": "Islamic TV",
