@@ -796,15 +796,15 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://proxy.hridoytv.workers.dev/srktv.m3u8"
+        "https://proxy.hridoytv.workers.dev/srktv2.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/srktv.m3u8",
+      "url": "https://proxy.hridoytv.workers.dev/srktv2.m3u8",
       "category": "Bangla",
       "logo": "https://i.ibb.co/QjrPw1s1/7a733e74ad4c.jpg",
       "enabled": true,
-      "pinned": true,
+      "pinned": false,
       "isNew": false,
       "newUntil": null,
       "order": 41
