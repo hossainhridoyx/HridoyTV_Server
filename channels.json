@@ -1357,49 +1357,6 @@
       "order": 72
     },
     {
-      "name": "Ktv Bangla",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/ktvbangla2.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/ktvbangla2.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/V6LZkjBr/In-Shot-20261222-014805529.jpg",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 73
-    },
-    {
-      "name": "Thikana TV",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/thikanatv.m3u8",
-        "https://jbd.hossainhridoy.workers.dev/thikanatv.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/thikanatv.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/tRL4gCYf/Hridoy-TV-bangla-(13).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 74
-    },
-    {
       "name": "Ayna TV",
       "type": "custom",
       "wantedSources": [],
@@ -1609,27 +1566,6 @@
       "isNew": false,
       "newUntil": null,
       "order": 88
-    },
-    {
-      "name": "Star Sports 3",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/starsports3-s.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/starsports3-s.m3u8",
-      "category": "Sports",
-      "logo": "https://i.postimg.cc/7PX2ygnb/In-Shot-20260820-115233215.jpg",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 90
     },
     {
       "name": "Ten cricket",
