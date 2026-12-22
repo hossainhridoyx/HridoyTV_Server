@@ -1799,6 +1799,27 @@
       "order": 103
     },
     {
+      "name": "Star gold HD",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "http://maxotts.maxdigitaltv.com/x-media/C103/master.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "http://maxotts.maxdigitaltv.com/x-media/C103/master.m3u8",
+      "category": "Movies",
+      "logo": "https://i.postimg.cc/GpzhTJZK/In-Shot-20260906-204109194.jpg",
+      "enabled": true,
+      "pinned": false,
+      "isNew": true,
+      "newUntil": null,
+      "order": 104
+    },
+    {
       "name": "Zee Cinema",
       "type": "custom",
       "wantedSources": [],
