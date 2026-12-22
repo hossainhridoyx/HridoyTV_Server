@@ -2746,6 +2746,27 @@
       "order": 449
     },
     {
+      "name": "Islamic Channel Bangla",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/islamicchannelbangla.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/islamicchannelbangla.m3u8",
+      "category": "Religious",
+      "logo": "https://i.postimg.cc/d0S5cvCY/Hridoy-TV-new-channel-(5).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 450
+    },
+    {
       "name": "Iqra Bangla TV",
       "type": "custom",
       "wantedSources": [],
