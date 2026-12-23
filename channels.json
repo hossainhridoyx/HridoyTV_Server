@@ -2206,11 +2206,12 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
+        "http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass",
         "https://proxy.hridoytv.workers.dev/sonypal.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/sonypal.m3u8",
+      "url": "http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass",
       "category": "Entertainment",
       "logo": "https://i.postimg.cc/wxbfySWm/Hridoy-TV-pro-(26).webp",
       "enabled": true,
