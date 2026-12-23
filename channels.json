@@ -470,6 +470,27 @@
       "order": 23
     },
     {
+      "name": "News24",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/news242.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/news242.m3u8",
+      "category": "News",
+      "logo": "https://i.ibb.co/b8ywL7x/bcc903b58b02.jpg",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 24
+    },
+    {
       "name": "DBC News",
       "type": "custom",
       "wantedSources": [],
