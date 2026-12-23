@@ -901,12 +901,12 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://wpu.hridoytv-direct.workers.dev/gtv2.m3u8",
+        "https://proxy.hridoytv.workers.dev/gtv.m3u8",
         "https://wpu.hridoytv-direct.workers.dev/gtv2.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://wpu.hridoytv-direct.workers.dev/gtv2.m3u8",
+      "url": "https://proxy.hridoytv.workers.dev/gtv.m3u8",
       "category": "Bangla",
       "logo": "https://i.ibb.co/Df31qr13/a81357f8ba2d.jpg",
       "enabled": true,
