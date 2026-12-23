@@ -68,6 +68,27 @@
       "order": 1
     },
     {
+      "name": "Star Jalsha HD",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://app.uckingcrazy1.workers.dev/api/play/Star%20Jalsha.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://app.uckingcrazy1.workers.dev/api/play/Star%20Jalsha.m3u8",
+      "category": "Indian Bangla",
+      "logo": "https://i.postimg.cc/28GZ2hQs/Resized-Image-2026-08-10-11-48-00-8830-4.webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 2
+    },
+    {
       "name": "Zee Bangla",
       "type": "custom",
       "wantedSources": [],
