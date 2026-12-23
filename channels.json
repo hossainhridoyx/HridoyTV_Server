@@ -1567,6 +1567,28 @@
       "order": 90
     },
     {
+      "name": "A sports",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://app.uckingcrazy1.workers.dev/api/play/A%20Sports.m3u8",
+        "https://proxy.hridoytv.workers.dev/asports-s.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://app.uckingcrazy1.workers.dev/api/play/A%20Sports.m3u8",
+      "category": "Sports",
+      "logo": "https://i.postimg.cc/T35zN6bL/A-sports-Hridoy-TV.jpg",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 91
+    },
+    {
       "name": "Willow",
       "type": "custom",
       "wantedSources": [],
