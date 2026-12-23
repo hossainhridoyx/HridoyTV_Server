@@ -1609,6 +1609,27 @@
       "order": 95
     },
     {
+      "name": "Sony Ten 1",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/sonyten1.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/sonyten1.m3u8",
+      "category": "Sports",
+      "logo": "https://i.postimg.cc/L5crRk13/Resized-Image-2026-06-25-09-53-34-9141-4.webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 96
+    },
+    {
       "name": "Sony Ten 2",
       "type": "custom",
       "wantedSources": [],
