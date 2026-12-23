@@ -3040,6 +3040,28 @@
       "order": 464
     },
     {
+      "name": "Sangeet Bangla",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/sangeetbangla.m3u8",
+        "https://csockets.hellohridoy.workers.dev/sangeet bangla.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/sangeetbangla.m3u8",
+      "category": "Other",
+      "logo": "https://i.postimg.cc/jdctrmjG/Resized-Image-2026-06-25-11-01-25-8950-3.webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 465
+    },
+    {
       "name": "Rana cable Music",
       "type": "custom",
       "wantedSources": [],
