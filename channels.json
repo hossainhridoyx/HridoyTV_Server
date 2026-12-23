@@ -1175,11 +1175,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://wpu.hridoytv-direct.workers.dev/banglatvbd.m3u8"
+        "https://proxy.hridoytv.workers.dev/banglatv.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://wpu.hridoytv-direct.workers.dev/banglatvbd.m3u8",
+      "url": "https://proxy.hridoytv.workers.dev/banglatv.m3u8",
       "category": "Bangla",
       "logo": "https://i.postimg.cc/C1LPT6Q0/Hridoy-TV-Bangla-channel-(10).webp",
       "enabled": true,
@@ -1187,27 +1187,6 @@
       "isNew": false,
       "newUntil": null,
       "order": 63
-    },
-    {
-      "name": "Bangla TV Europe",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://wpu.hridoytv-direct.workers.dev/banglatve.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://wpu.hridoytv-direct.workers.dev/banglatve.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/MTrBvh93/In-Shot-20260824-123555969.jpg",
-      "enabled": true,
-      "pinned": true,
-      "isNew": false,
-      "newUntil": null,
-      "order": 64
     },
     {
       "name": "Global TV",
