@@ -413,12 +413,13 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
+        "https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8",
         "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/tracks-v1a1/mono.m3u8",
         "https://proxy.hridoytv.workers.dev/ekhontv.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/tracks-v1a1/mono.m3u8",
+      "url": "https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8",
       "category": "News",
       "logo": "https://i.ibb.co/tpg4njxJ/c86d54847aa6.jpg",
       "enabled": true,
