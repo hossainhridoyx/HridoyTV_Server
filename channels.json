@@ -1385,11 +1385,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://proxy.workers.dev/nabirtv.m3u8"
+        "https://proxy.hridoytv.workers.dev/nabirtv.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.workers.dev/nabirtv.m3u8",
+      "url": "https://proxy.hridoytv.workers.dev/nabirtv.m3u8",
       "category": "Bangla",
       "logo": "https://i.postimg.cc/4NPG8cZT/In-Shot-20261226-144212684.jpg",
       "enabled": true,
