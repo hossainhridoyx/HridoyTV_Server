@@ -923,11 +923,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://proxy.hridoytv.workers.dev/atnbangla.m3u8"
+        "https://proxy.hridoytv.workers.dev/atnbangla2.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/atnbangla.m3u8",
+      "url": "https://proxy.hridoytv.workers.dev/atnbangla2.m3u8",
       "category": "Bangla",
       "logo": "https://i.postimg.cc/VNwy5s5f/Hridoy-TV-new-(2).webp",
       "enabled": true,
