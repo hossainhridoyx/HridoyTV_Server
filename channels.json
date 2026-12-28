@@ -68,27 +68,6 @@
       "order": 1
     },
     {
-      "name": "Star Jalsha HD",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://app.uckingcrazy1.workers.dev/api/play/Star%20Jalsha.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://app.uckingcrazy1.workers.dev/api/play/Star%20Jalsha.m3u8",
-      "category": "Indian Bangla",
-      "logo": "https://i.postimg.cc/28GZ2hQs/Resized-Image-2026-08-10-11-48-00-8830-4.webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 2
-    },
-    {
       "name": "Zee Bangla",
       "type": "custom",
       "wantedSources": [],
@@ -236,29 +215,6 @@
       "isNew": false,
       "newUntil": null,
       "order": 10
-    },
-    {
-      "name": "Jalsha Movies",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://xstream736.emonsa798.workers.dev/live/obiramtvlive/123/425.m3u8",
-        "https://app.uckingcrazy1.workers.dev/api/play/Jalsha%20Movies.m3u8",
-        "https://proxy.hridoytv.workers.dev/jalshamovies-s.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://xstream736.emonsa798.workers.dev/live/obiramtvlive/123/425.m3u8",
-      "category": "Indian Bangla",
-      "logo": "https://i.postimg.cc/brqnyQ24/Resized-Image-2026-07-01-14-41-48-1300-3.webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 11
     },
     {
       "name": "Zee Bangla Sonar",
