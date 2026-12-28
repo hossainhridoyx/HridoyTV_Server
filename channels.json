@@ -726,28 +726,6 @@
       "order": 40
     },
     {
-      "name": "BTV News",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8",
-        "https://btv.hridoytv-channel.workers.dev/news.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/Rhn6qk5f/Resized-Image-2026-07-24-12-00-40-9321-2.webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 41
-    },
-    {
       "name": "SRK TV",
       "type": "custom",
       "wantedSources": [],
@@ -809,27 +787,6 @@
       "isNew": false,
       "newUntil": null,
       "order": 45
-    },
-    {
-      "name": "Nagorik TV 2",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/nagoriktv2.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/nagoriktv2.m3u8",
-      "category": "Bangla",
-      "logo": "https://i.postimg.cc/W3HpVd9w/In-Shot-20261221-141856878.jpg",
-      "enabled": true,
-      "pinned": false,
-      "isNew": false,
-      "newUntil": null,
-      "order": 46
     },
     {
       "name": "GTV",
@@ -980,25 +937,25 @@
       "order": 53
     },
     {
-      "name": "Ekushey TV",
+      "name": "NTV",
       "type": "custom",
       "wantedSources": [],
       "customMatchNames": [],
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://proxy.hridoytv.workers.dev/ekusheytv.m3u8"
+        "https://proxy.hridoytv.workers.dev/ntv2.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/ekusheytv.m3u8",
+      "url": "https://proxy.hridoytv.workers.dev/ntv2.m3u8",
       "category": "Bangla",
-      "logo": "https://i.postimg.cc/50N7dkkh/Hridoy-TV-Bangla-channel-(4).webp",
+      "logo": "https://i.ibb.co/99T05yyw/fe2bed6ac5af.jpg",
       "enabled": true,
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 55
+      "order": 54
     },
     {
       "name": "Ekushay TV 2",
