@@ -768,6 +768,27 @@
       "order": 43
     },
     {
+      "name": "Banglavission",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/banglavision.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/banglavision.m3u8",
+      "category": "Bangla",
+      "logo": "https://i.ibb.co/GvnLQr2Q/6bf3cbbdd636.jpg",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 44
+    },
+    {
       "name": "Nagorik TV",
       "type": "custom",
       "wantedSources": [],
