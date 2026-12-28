@@ -543,11 +543,12 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
+        "https://www.jagonews24.com/api/live-proxy?file=tracks-v1a1%2Fmono.m3u8",
         "https://proxy.hridoytv.workers.dev/jagonews24.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/jagonews24.m3u8",
+      "url": "https://www.jagonews24.com/api/live-proxy?file=tracks-v1a1%2Fmono.m3u8",
       "category": "News",
       "logo": "https://i.ibb.co/tPh8mrH2/633b90e781f7.jpg",
       "enabled": true,
