@@ -1307,11 +1307,12 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
+        "https://tab.tabtvpro.workers.dev/stream/ch_a4c81f37?k=expire2372882",
         "https://proxy.hridoytv.workers.dev/nabirtv.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/nabirtv.m3u8",
+      "url": "https://tab.tabtvpro.workers.dev/stream/ch_a4c81f37?k=expire2372882",
       "category": "Bangla",
       "logo": "https://i.postimg.cc/4NPG8cZT/In-Shot-20261226-144212684.jpg",
       "enabled": true,
