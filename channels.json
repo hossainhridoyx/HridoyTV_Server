@@ -3390,6 +3390,27 @@
       "order": 460
     },
     {
+      "name": "Channel 16",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://jbd.hossainhridoy.workers.dev/stream/channel16bd.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://jbd.hossainhridoy.workers.dev/stream/channel16bd.m3u8",
+      "category": "Other",
+      "logo": "https://i.postimg.cc/zfNm3D3f/Hridoy-TV-new-(4).webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 465
+    },
+    {
       "name": "Music Bangla",
       "type": "custom",
       "wantedSources": [],
