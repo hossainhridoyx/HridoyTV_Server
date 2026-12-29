@@ -437,11 +437,12 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
+        "https://jbd.hossainhridoy.workers.dev/stream/news24local.m3u8",
         "https://proxy.hridoytv.workers.dev/news242.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/news242.m3u8",
+      "url": "https://jbd.hossainhridoy.workers.dev/stream/news24local.m3u8",
       "category": "News",
       "logo": "https://i.ibb.co/b8ywL7x/bcc903b58b02.jpg",
       "enabled": true,
