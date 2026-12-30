@@ -2451,11 +2451,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://play.hridoytv-top.workers.dev/yay.m3u8"
+        "https://play.hridoytv-engine.workers.dev/sonyyay.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://play.hridoytv-top.workers.dev/yay.m3u8",
+      "url": "https://play.hridoytv-engine.workers.dev/sonyyay.m3u8",
       "category": "Kids",
       "logo": "https://i.postimg.cc/KzWhg9TZ/Hridoy-TV-cartoon-(8).webp",
       "enabled": true,
