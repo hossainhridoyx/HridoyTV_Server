@@ -1576,6 +1576,28 @@
       "order": 83
     },
     {
+      "name": "Green TV",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://jbd.hossainhridoy.workers.dev/stream/greentv.m3u8",
+        "https://proxy.hridoytv.workers.dev/greentv.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://jbd.hossainhridoy.workers.dev/stream/greentv.m3u8",
+      "category": "Bangla",
+      "logo": "https://i.postimg.cc/KzvqSsHZ/Hridoy-TV-Bangla-channel-(13).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 84
+    },
+    {
       "name": "Doyel TV",
       "type": "custom",
       "wantedSources": [],
