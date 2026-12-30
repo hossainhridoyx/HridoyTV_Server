@@ -3562,6 +3562,28 @@
       "order": 470
     },
     {
+      "name": "Zodiak TV",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://jbd.hossainhridoy.workers.dev/stream/zodiaktv.m3u8",
+        "https://proxy.hridoytv.workers.dev/zodiaktv.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://jbd.hossainhridoy.workers.dev/stream/zodiaktv.m3u8",
+      "category": "Other",
+      "logo": "https://i.postimg.cc/hv5f0XXh/In-Shot-20260828-210021919.jpg",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 471
+    },
+    {
       "name": "Rana cable Music",
       "type": "custom",
       "wantedSources": [],
