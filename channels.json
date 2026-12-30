@@ -2535,11 +2535,12 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
+        "https://tvsen7.aynaott.com/disney/index.m3u8",
         "https://proxy.hridoytv.workers.dev/disneyjr.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/disneyjr.m3u8",
+      "url": "https://tvsen7.aynaott.com/disney/index.m3u8",
       "category": "Kids",
       "logo": "https://i.postimg.cc/7PQsGpKF/Hridoy-TV-pro-(17).webp",
       "enabled": true,
