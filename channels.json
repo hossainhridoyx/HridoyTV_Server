@@ -3355,11 +3355,12 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
+        "https://jbd.hossainhridoy.workers.dev/stream/iqrabanglatvoffice.m3u8",
         "https://proxy.hridoytv.workers.dev/iqrabangla.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/iqrabangla.m3u8",
+      "url": "https://jbd.hossainhridoy.workers.dev/stream/iqrabanglatvoffice.m3u8",
       "category": "Religious",
       "logo": "https://i.postimg.cc/85Jt13R0/Hridoy-TV-new-channel-(7).webp",
       "enabled": true,
