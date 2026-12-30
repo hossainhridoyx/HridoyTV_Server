@@ -3246,6 +3246,69 @@
       "order": 177
     },
     {
+      "name": "Discovery Science",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://play.hridoytv-top.workers.dev/discoveryscience.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://play.hridoytv-top.workers.dev/discoveryscience.m3u8",
+      "category": "Lifestyle/Doc",
+      "logo": "https://i.postimg.cc/pdpLX648/Hridoy-TV-channel-(14).webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 178
+    },
+    {
+      "name": "Discovery Investigation",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://play.hridoytv-top.workers.dev/investigationdiscoveryhd.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://play.hridoytv-top.workers.dev/investigationdiscoveryhd.m3u8",
+      "category": "Lifestyle/Doc",
+      "logo": "https://i.postimg.cc/9frQFnK9/Hridoy-TV-channel-(13).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": false,
+      "newUntil": null,
+      "order": 179
+    },
+    {
+      "name": "Discovery Turbo",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://play.hridoytv-top.workers.dev/discoveryturbo.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://play.hridoytv-top.workers.dev/discoveryturbo.m3u8",
+      "category": "Lifestyle/Doc",
+      "logo": "https://i.postimg.cc/Lsn86bwZ/Hridoy-TV-channel-(12).webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 180
+    },
+    {
       "name": "National Geographic HD",
       "type": "custom",
       "wantedSources": [],
@@ -3264,7 +3327,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 178
+      "order": 181
     },
     {
       "name": "History TV",
@@ -3285,7 +3348,28 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 179
+      "order": 182
+    },
+    {
+      "name": "Sony BBC Earth",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://play.hridoytv-top.workers.dev/sonybbcearthhd.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://play.hridoytv-top.workers.dev/sonybbcearthhd.m3u8",
+      "category": "Lifestyle/Doc",
+      "logo": "https://i.postimg.cc/6Qyp5mgV/Hridoy-TV-channel-(16).webp",
+      "enabled": true,
+      "pinned": true,
+      "isNew": false,
+      "newUntil": null,
+      "order": 183
     },
     {
       "name": "Discover Pakistan",
@@ -3306,7 +3390,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 181
+      "order": 185
     },
     {
       "name": "Travel Xp",
@@ -3327,7 +3411,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 182
+      "order": 186
     },
     {
       "name": "Safari",
@@ -3348,7 +3432,7 @@
       "pinned": false,
       "isNew": true,
       "newUntil": null,
-      "order": 184
+      "order": 188
     },
     {
       "name": "4k Travel TV",
@@ -3369,7 +3453,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 185
+      "order": 189
     },
     {
       "name": "CGTN document",
@@ -3390,7 +3474,7 @@
       "pinned": false,
       "isNew": true,
       "newUntil": null,
-      "order": 186
+      "order": 190
     },
     {
       "name": "Islamic TV",
