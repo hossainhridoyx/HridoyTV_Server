@@ -96,11 +96,11 @@
       "customErrorEnabled": false,
       "customErrorMessage": "",
       "streams": [
-        "https://play.hridoytv-top.workers.dev/zeebangla.m3u8"
+        "https://play.hridoytv-engine.workers.dev/zeebangla.m3u8"
       ],
       "backupStreams": [],
       "wantedSource": "",
-      "url": "https://play.hridoytv-top.workers.dev/zeebangla.m3u8",
+      "url": "https://play.hridoytv-engine.workers.dev/zeebangla.m3u8",
       "category": "Indian Bangla",
       "logo": "https://i.ibb.co.com/b50QqJF4/In-Shot-20260810-012546278.jpg",
       "enabled": true,
