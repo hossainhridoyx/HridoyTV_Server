@@ -2365,27 +2365,6 @@
       "order": 128
     },
     {
-      "name": "Gold Cricket",
-      "type": "custom",
-      "wantedSources": [],
-      "customMatchNames": [],
-      "customErrorEnabled": false,
-      "customErrorMessage": "",
-      "streams": [
-        "https://proxy.hridoytv.workers.dev/goldcricicket.m3u8"
-      ],
-      "backupStreams": [],
-      "wantedSource": "",
-      "url": "https://proxy.hridoytv.workers.dev/goldcricicket.m3u8",
-      "category": "Sports",
-      "logo": "https://i.postimg.cc/6qtkSHgQ/Hridoy-TV-new-channels-(39).webp",
-      "enabled": true,
-      "pinned": false,
-      "isNew": true,
-      "newUntil": null,
-      "order": 129
-    },
-    {
       "name": "Xtreme Sports",
       "type": "custom",
       "wantedSources": [],
@@ -2403,6 +2382,27 @@
       "enabled": true,
       "pinned": false,
       "isNew": false,
+      "newUntil": null,
+      "order": 129
+    },
+    {
+      "name": "Gold Cricket",
+      "type": "custom",
+      "wantedSources": [],
+      "customMatchNames": [],
+      "customErrorEnabled": false,
+      "customErrorMessage": "",
+      "streams": [
+        "https://proxy.hridoytv.workers.dev/goldcricicket.m3u8"
+      ],
+      "backupStreams": [],
+      "wantedSource": "",
+      "url": "https://proxy.hridoytv.workers.dev/goldcricicket.m3u8",
+      "category": "Sports",
+      "logo": "https://i.postimg.cc/6qtkSHgQ/Hridoy-TV-new-channels-(39).webp",
+      "enabled": true,
+      "pinned": false,
+      "isNew": true,
       "newUntil": null,
       "order": 130
     },
@@ -3775,7 +3775,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 456
+      "order": 455
     },
     {
       "name": "Islamic Channel Bangla",
@@ -3796,7 +3796,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 457
+      "order": 456
     },
     {
       "name": "Iqra Bangla TV",
@@ -3818,7 +3818,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 458
+      "order": 457
     },
     {
       "name": "Deen TV Bangla",
@@ -3839,7 +3839,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 459
+      "order": 458
     },
     {
       "name": "Peace TV Bangla",
@@ -3860,7 +3860,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 460
+      "order": 459
     },
     {
       "name": "Peace TV English",
@@ -3881,7 +3881,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 461
+      "order": 460
     },
     {
       "name": "Azan TV",
@@ -3902,7 +3902,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 464
+      "order": 463
     },
     {
       "name": "Channel 16",
@@ -3923,7 +3923,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 469
+      "order": 468
     },
     {
       "name": "Music Bangla",
@@ -3944,7 +3944,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 470
+      "order": 469
     },
     {
       "name": "Sangeet Bangla",
@@ -3966,7 +3966,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 471
+      "order": 470
     },
     {
       "name": "Moon TV Bangla",
@@ -3988,7 +3988,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 472
+      "order": 471
     },
     {
       "name": "Zodiak TV",
@@ -4010,7 +4010,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 473
+      "order": 472
     },
     {
       "name": "Rana cable Music",
@@ -4031,7 +4031,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 474
+      "order": 473
     },
     {
       "name": "Joo Music",
@@ -4052,7 +4052,7 @@
       "pinned": true,
       "isNew": true,
       "newUntil": null,
-      "order": 477
+      "order": 476
     },
     {
       "name": "Punjabi Hits",
@@ -4073,7 +4073,7 @@
       "pinned": true,
       "isNew": true,
       "newUntil": null,
-      "order": 478
+      "order": 477
     },
     {
       "name": "B4U music",
@@ -4094,7 +4094,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 479
+      "order": 478
     },
     {
       "name": "Zoom",
@@ -4115,7 +4115,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 480
+      "order": 479
     },
     {
       "name": "9XM",
@@ -4136,7 +4136,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 481
+      "order": 480
     },
     {
       "name": "9X Jalwa",
@@ -4157,7 +4157,7 @@
       "pinned": false,
       "isNew": false,
       "newUntil": null,
-      "order": 482
+      "order": 481
     },
     {
       "name": "9X Jakaas",
@@ -4178,7 +4178,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 483
+      "order": 482
     },
     {
       "name": "Balle Balle TV",
@@ -4199,7 +4199,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 485
+      "order": 484
     },
     {
       "name": "Sana Music",
@@ -4220,7 +4220,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 487
+      "order": 486
     },
     {
       "name": "PTC Music",
@@ -4241,7 +4241,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 488
+      "order": 487
     },
     {
       "name": "Yrf Music",
@@ -4262,7 +4262,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 494
+      "order": 493
     },
     {
       "name": "Fon music",
@@ -4283,7 +4283,7 @@
       "pinned": true,
       "isNew": true,
       "newUntil": null,
-      "order": 495
+      "order": 494
     },
     {
       "name": "MTV",
@@ -4304,7 +4304,7 @@
       "pinned": false,
       "isNew": true,
       "newUntil": null,
-      "order": 496
+      "order": 495
     },
     {
       "name": "Tarang Music",
@@ -4325,7 +4325,7 @@
       "pinned": false,
       "isNew": true,
       "newUntil": null,
-      "order": 497
+      "order": 496
     },
     {
       "name": "Epic Music",
@@ -4346,7 +4346,7 @@
       "pinned": true,
       "isNew": false,
       "newUntil": null,
-      "order": 498
+      "order": 497
     }
   ]
 }
